@@ -26,7 +26,7 @@ var KOLOM_LEMBAR_SUMBER = ['kode', 'nama', 'jenis', 'alamat', 'tab_tujuan', 'ind
   'diperbarui', 'baris', 'status', 'sidik'];
 
 /** Naikkan bila cara olah sumber berubah, agar semua sumber dibaca ulang sekali. */
-var VERSI_PENGIMPOR = '2026-11-28.2';
+var VERSI_PENGIMPOR = '2026-11-29.1';
 /** Pengimpor yang selalu dibaca ulang (isinya dari API yang tidak bisa disidik dari alamatnya). */
 var SELALU_BACA = { rbm: true };
 
@@ -1022,12 +1022,15 @@ var PENGIMPOR = {
     return tulisDM_(M, label, baris);
   },
 
-  /** Titik panas (hotspot) = Kebakaran Hutan dan Lahan dengan sumber informasi Hotspot satelit. */
+  /**
+   * Titik panas (hotspot) = Kebakaran Hutan dan Lahan dengan sumber informasi Hotspot satelit. Satu baris per titik:
+   * `ev` (kejadian hasil model Asal Api) dipakai bersama oleh banyak titik, jadi ID memakai waktu, koordinat, dan satelit.
+   */
   titik_panas: function (M, s) {
     var label = LABEL_SUMBER.titik_panas, sekarang = new Date();
     var baris = (ambilJson_(alamat_(M, s)[0]).features || []).map(function (f) {
       var q = f.properties || {}, c = f.geometry ? f.geometry.coordinates : [NaN, NaN], t = String(q.t || '');
-      var b = { 'ID Observasi': 'hs-' + (q.ev || md5_(t + c[0] + c[1] + q.s).slice(0, 12)), 'Sumber': label };
+      var b = { 'ID Observasi': 'hs-' + md5_(t + c[0] + c[1] + (q.s || q.src || '')).slice(0, 12), 'Sumber': label };
       waktuBaku_(b, t.slice(0, 10));
       b['Waktu'] = t.slice(11, 16);
       resorBaku_(M, b, c[0], c[1], '');
@@ -1035,9 +1038,10 @@ var PENGIMPOR = {
       b['Mandat'] = 'Titik panas ' + (q.src || '');
       isiDM_(M, b, 'aktivitasmanusia.kebakaranhutandanlahan.', {
         tipetemuan: { k: 'kebakaranhutandanlahan.potensiterbakar.' }, tmbsumberinfokebakaran: { k: 'hotspotsatelit' },
-        keterangan: ['Satelit ' + (q.s || q.src || ''), q.c ? 'kepercayaan ' + ({ L: 'rendah', M: 'sedang', H: 'tinggi' }[q.c] || q.c) : '',
+        keterangan: [q.s ? 'Satelit ' + q.s : '', q.src ? 'sumber ' + (q.src === 'FIRMS' ? 'NASA FIRMS' : q.src) : '', q.c ? 'kepercayaan ' + ({ L: 'rendah', M: 'sedang', H: 'tinggi' }[q.c] || q.c) : '',
           q.tn === true ? 'di dalam TN' : q.tn === false ? 'di luar TN' : '', q.desa ? 'desa ' + q.desa : '',
-          q.kec ? 'kecamatan ' + q.kec : '', q.kab ? 'kabupaten ' + q.kab : ''].filter(String).join('; ')
+          q.kec ? 'kecamatan ' + q.kec : '', q.kab ? 'kabupaten ' + q.kab : '',
+          q.ev ? 'kelompok kejadian ' + q.ev + ' (model Asal Api, bukan laporan lapangan)' : ''].filter(String).join('; ')
       });
       b['X'] = c[0]; b['Y'] = c[1]; b['Berkas'] = 'titik_panas.geojson'; b['Diproses'] = sekarang;
       return b;
@@ -1045,7 +1049,10 @@ var PENGIMPOR = {
     return tulisDM_(M, label, baris);
   },
 
-  /** Bidang areal terbakar hasil delineasi manual = Kebakaran Hutan dan Lahan (bekas kebakaran, luas terbakar). */
+  /**
+   * Bidang areal terbakar = Kebakaran Hutan dan Lahan (bekas kebakaran, luas terbakar): delineasi manual musim berjalan
+   * dan rekap tahunan Balai (historis: true, mulai 2023; tanggal = akhir bulan terbakar, 31 Desember bila bulannya kosong).
+   */
   areal_terbakar: function (M, s) {
     var label = LABEL_SUMBER.areal_terbakar, sekarang = new Date();
     var baris = (ambilJson_(alamat_(M, s)[0]).features || []).map(function (f) {
@@ -1059,8 +1066,10 @@ var PENGIMPOR = {
         tipetemuan: { k: 'kebakaranhutandanlahan.bekaskebakaran.' }, tmbluasterbakarha: angkaAtauKosong_(q.luas_ha),
         jumlah: angkaAtauKosong_(q.luas_ha), satuan: { k: 'hektar' }, tmbstatusapi: { k: 'bekasterbakar' },
         tmbsumberinfokebakaran: { k: 'lainnya' },
-        keterangan: ['Delineasi manual citra', q.tn_persen !== undefined ? q.tn_persen + ' persen di TN' : '',
-          q.luar_kawasan ? 'di luar kawasan' : '', asli.Zona ? 'zona ' + asli.Zona : '', asli.Grid ? 'grid ' + asli.Grid : '',
+        keterangan: [q.historis ? 'Rekap tahunan areal terbakar ' + (q.tahun || asli.Tahun || '') + ' (SHP Balai)' : 'Delineasi manual citra',
+          q.historis && !q.bulan ? 'bulan kejadian tidak tercatat' : '',
+          q.tn_persen !== undefined ? q.tn_persen + ' persen di TN' : '',
+          q.luar_kawasan ? 'di luar kawasan' : '', (q.zona || asli.Zona) ? 'zona ' + (q.zona || asli.Zona) : '', asli.Grid ? 'grid ' + asli.Grid : '',
           asli.Bulan ? 'bulan kejadian ' + asli.Bulan : '', asli.Tahun ? 'tahun kejadian ' + asli.Tahun : ''].filter(String).join('; ')
       });
       b['X'] = c[0]; b['Y'] = c[1]; b['Berkas'] = q.file || ''; b['Diproses'] = sekarang;

@@ -37,7 +37,7 @@ AI tidak membaca seluruh data. Ia hanya meminta hitungan lewat alat, dan Apps Sc
 | `areal_terbakar` | Rekap delineasi areal terbakar musim ini | Simulasi-API-Tambora |
 | `tenurial` | Rangkuman pulbaket konflik tenurial Karya Sari dan So Tompo | `data/tenurial/` repo ini |
 
-Data SMART dan RBM memakai batas **enam resor lama**, sama dengan dashboard aslinya. Data Resor Pengelolaan memakai **tujuh resor 2026**. Bot diberi tahu perbedaan ini dan menyebutkannya bila pertanyaan menyangkut keduanya.
+Data SMART dan RBM memakai batas **enam resor lama**, sama dengan dashboard aslinya. Data Resor Pengelolaan dan areal terbakar (Simulasi-API-Tambora, termasuk rekap per tahun dan terbakar berulang 2023–2026) memakai **tujuh resor 2026**. Bot diberi tahu perbedaan ini dan menyebutkannya bila pertanyaan menyangkut keduanya.
 
 ## Yang perlu disiapkan
 
