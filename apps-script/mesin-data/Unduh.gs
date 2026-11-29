@@ -12,9 +12,10 @@
  * (bahan Kalkulator Teknis) tidak ditawarkan: induknya ada di Pengaturan UNDUH_INDUK_TANPA.
  *
  * Hanya pegawai yang sudah masuk lewat gerbang hub yang bisa mengunduh: token sesi diperiksa ke aplikasi web Tanya Data
- * (Pengaturan URL_TANYA_DATA, aksi "siapa"). Kolom data pribadi (Pengaturan UNDUH_KOLOM_ADMIN dan kolom_admin di
- * Katalog) hanya ikut terunduh untuk akun berperan admin. Sumber yang akses_unduh-nya "admin" di lembar Sumber (misalnya
- * rekap laporan kejadian) tidak punya tab sendiri: barisnya di tab rekap (kolom Sumber) hanya terlihat oleh admin.
+ * (Pengaturan URL_TANYA_DATA, aksi "siapa"). Semua akun yang masuk melihat dan mengunduh data yang sama, termasuk kolom
+ * data pribadi dan baris laporan kejadian (Deo, 29 November 2026). Pengaturan UNDUH_BEDAKAN_PERAN = "ya" menyalakan lagi
+ * pembedaan peran: kolom data pribadi (Pengaturan UNDUH_KOLOM_ADMIN dan kolom_admin di Katalog) dan baris sumber yang
+ * akses_unduh-nya "admin" di lembar Sumber (sumber tanpa tab sendiri, barisnya di tab rekap) hanya untuk akun admin.
  *
  * Lembar "Katalog": satu baris per tab data. Kolom judul, tema, keterangan, akses (pegawai, admin, tidak), kolom_admin,
  * dan tampil boleh diubah; kolom lain dihitung ulang skrip setiap data berubah (kolom sub berisi ringkasan tiap sub data).
@@ -564,6 +565,14 @@ function daftarAdmin_(M, kat) {
   return daftarKoma_(aturUnduh_(M, 'UNDUH_KOLOM_ADMIN', UNDUH_ADMIN_BAWAAN)).concat(daftarKoma_(kat.kolom_admin));
 }
 
+/**
+ * Pembedaan admin dan pegawai di Unduh Data: bawaannya mati, semua akun yang masuk melihat data yang sama (Deo,
+ * 29 November 2026). Pengaturan UNDUH_BEDAKAN_PERAN = "ya" menyalakannya lagi.
+ */
+function bedakanPeran_(M) {
+  return /^(ya|y|true|1)$/i.test(String(aturUnduh_(M, 'UNDUH_BEDAKAN_PERAN', 'tidak')).trim());
+}
+
 /** Kolom yang tidak ikut diunduh: {nama kolom: 'sembunyi' | 'admin'}. */
 function kolomTolak_(M, kat, kepala, sesi) {
   var sembunyi = daftarKoma_(aturUnduh_(M, 'UNDUH_KOLOM_SEMBUNYI', UNDUH_SEMBUNYI_BAWAAN));
@@ -571,7 +580,7 @@ function kolomTolak_(M, kat, kepala, sesi) {
   kepala.forEach(function (h) {
     if (!h) return;
     if (cocokAwal_(h, sembunyi)) tolak[h] = 'sembunyi';
-    else if (sesi.peran !== 'admin' && cocokAwal_(h, admin)) tolak[h] = 'admin';
+    else if (!sesi.penuh && cocokAwal_(h, admin)) tolak[h] = 'admin';
   });
   return tolak;
 }
@@ -795,7 +804,7 @@ function bolehLihat_(kat, M) {
 }
 
 function terkunci_(kat, sesi) {
-  return String(kat.akses).toLowerCase() === 'admin' && sesi.peran !== 'admin';
+  return String(kat.akses).toLowerCase() === 'admin' && !sesi.penuh;
 }
 
 function bukaTabKatalog_(M, kat) {
@@ -848,12 +857,12 @@ function dataDariTab_(r) {
 }
 
 /**
- * Ringkasan tersimpan satu bagian: dari ringkasan sub data, atau dari baris Katalog untuk tab utuh. Akun selain admin
- * memakai ringkasan p (tanpa baris sumber khusus admin) bila ada.
+ * Ringkasan tersimpan satu bagian: dari ringkasan sub data, atau dari baris Katalog untuk tab utuh. Akun tanpa akses
+ * penuh (hanya ada bila UNDUH_BEDAKAN_PERAN = ya) memakai ringkasan p (tanpa baris sumber khusus admin) bila ada.
  */
 function statBagian_(x, sesi) {
   var r = x.r, b = x.b;
-  if (b && b.p && !(sesi && sesi.peran === 'admin')) b = b.p;
+  if (b && b.p && !(sesi && sesi.penuh)) b = b.p;
   if (!b) {
     return { n: Number(r.jumlah_baris) || 0, tahun: [Number(r.tahun_awal) || null, Number(r.tahun_akhir) || null],
       titik: r.jumlah_titik === '' || r.jumlah_titik === undefined ? null : Number(r.jumlah_titik) || 0,
@@ -866,8 +875,8 @@ function statBagian_(x, sesi) {
 
 /**
  * Gabungan bagian satu data untuk katalog hub: jumlah baris, rentang tahun, kolom terisi yang boleh dilihat, pilihan
- * saring, dan tanda berkoordinat. Bagian dari tab khusus admin dilewati untuk akun pegawai; bila semua bagian khusus
- * admin, datanya terkunci.
+ * saring, dan tanda berkoordinat. Bagian dari tab khusus admin dilewati untuk akun tanpa akses penuh; bila semua bagian
+ * khusus admin, datanya terkunci (keduanya hanya bila UNDUH_BEDAKAN_PERAN = ya).
  */
 function gabungBagian_(M, sesi, bagian, zona) {
   var buka = bagian.filter(function (x) { return !terkunci_(x.r, sesi); }), pakai = buka.length ? buka : bagian;
@@ -952,7 +961,8 @@ function katalogUntuk_(M, sesi, m) {
   var tema = M.urutInduk.filter(function (k) { return !INDUK_GABUNG_UNDUH[k] && !tanpa[k]; }).map(function (k) {
     return { kode: k, nama: String(M.induk[k].nama || k), warna: String(M.induk[k].warna || '') };
   });
-  return { ok: true, versi: 2, nama: sesi.nama, peran: sesi.peran, tema: tema, dataset: data, diperbarui: akhir };
+  return { ok: true, versi: 2, nama: sesi.nama, peran: sesi.peran, penuh: !!sesi.penuh, bedakan: bedakanPeran_(M), tema: tema,
+    dataset: data, diperbarui: akhir };
 }
 
 function kepalaTab_(sh) {
@@ -970,8 +980,8 @@ function saringBagian_(M, sesi, x, saring, zona, memo) {
   var kk = 'kepala|' + x.r.id, kepala = memo[kk] || (memo[kk] = kepalaTab_(sh));
   var tolak = kolomTolak_(M, x.r, kepala, sesi), lewati = {};
   kepala.forEach(function (h, i) { if (tolak[h]) lewati[i] = true; });
-  var tolakSb = sesi.peran === 'admin' ? null : sumberKhususAdmin_(M);
-  var privasi = { lewati: lewati, iLain: kepala.indexOf('Atribut lain'), admin: sesi.peran === 'admin' ? null : daftarAdmin_(M, x.r),
+  var tolakSb = sesi.penuh ? null : sumberKhususAdmin_(M);
+  var privasi = { lewati: lewati, iLain: kepala.indexOf('Atribut lain'), admin: sesi.penuh ? null : daftarAdmin_(M, x.r),
     tolakSumber: tolakSb && Object.keys(tolakSb).length ? tolakSb : null };
   var n = Math.max(0, sh.getLastRow() - 1);
   var h = saringTab_(sh, kepala, n, saring, zona, x.b ? pencocokTersimpan_(x.b, x.r.daftarSub) : null, privasi, memo);
@@ -994,7 +1004,7 @@ function hitungUnduh_(M, sesi, m) {
     if (!d) return;
     var bagian = d.bagian.filter(function (x) { return !terkunci_(x.r, sesi); });
     if (!bagian.length) return;
-    var kunci = 'hitung_' + md5_([d.id, saringTeks, sesi.peran, versiSub_(M)].concat(bagian.map(function (x) {
+    var kunci = 'hitung_' + md5_([d.id, saringTeks, sesi.penuh ? 'penuh' : 'terbatas', versiSub_(M)].concat(bagian.map(function (x) {
       return x.r.id + ':' + x.r.jumlah_baris + ':' + waktuTeks_(x.r.diperbarui, zona);
     })).join('|'));
     var ada = cache.get(kunci);
@@ -1082,7 +1092,7 @@ function catatUnduh_(M, sesi, kat, m, jumlah) {
 
 /**
  * Periksa token sesi ke Tanya Data. Hasil disimpan 10 menit. Tanya Data versi lama (belum punya aksi "siapa")
- * diperiksa lewat aksi "sisa": sesi yang sah dianggap pegawai, jadi kolom khusus admin tetap tertutup.
+ * diperiksa lewat aksi "sisa": sesi yang sah dianggap pegawai (berpengaruh hanya bila UNDUH_BEDAKAN_PERAN = ya).
  */
 function cekSesi_(M, token) {
   if (!token || !/^[a-f0-9]{64}$/.test(String(token))) return null;
@@ -1122,6 +1132,7 @@ function doPost(e) {
   try {
     var M = muatRingan_(), sesi = cekSesi_(M, m.token);
     if (!sesi) return json_({ ok: false, galat: 'Sesi berakhir. Silakan masuk lagi.', masukLagi: true });
+    sesi.penuh = sesi.peran === 'admin' || !bedakanPeran_(M);
     if (m.aksi === 'katalog') return json_(katalogUntuk_(M, sesi, m));
     if (m.aksi === 'hitung') return json_(hitungUnduh_(M, sesi, m));
     if (m.aksi === 'unduh') return json_(ambilUnduh_(M, sesi, m));
@@ -1208,7 +1219,7 @@ function grafikTemuan_(M) {
 
 /** Menu "Uji Unduh Data": katalog, satu halaman data, sambungan ke Tanya Data, dan alamat aplikasi web. */
 function ujiUnduhData() {
-  var M = muatRingan_(), sesi = { u: 'uji', nama: 'Uji', peran: 'admin' }, pesan = [];
+  var M = muatRingan_(), sesi = { u: 'uji', nama: 'Uji', peran: 'admin', penuh: true }, pesan = [];
   var kat = katalogUntuk_(M, sesi, { versi: 2 }), jenis = function (j) { return kat.dataset.filter(function (x) { return x.jenis === j; }); };
   var sub = jenis('sub'), berisi = sub.filter(function (x) { return x.jumlah > 0; }), lain = jenis('lainnya');
   pesan.push(sub.length + ' sub data peta konsep (' + berisi.length + ' berisi data), ' + jenis('pendukung').length + ' data pendukung' +

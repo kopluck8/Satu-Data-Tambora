@@ -966,7 +966,7 @@ var PENGIMPOR = {
   /**
    * Pulbaket penggunaan lahan (konflik tenurial): isiannya Aktivitas Manusia > Penggunaan Kawasan (satu baris per
    * bidang) dan Aktivitas Manusia > Pelaku (satu baris per pengguna lahan dan pihak berpengaruh), di Rekap Temuan
-   * Gangguan Kawasan. Nama pelaku hanya untuk akun admin di Unduh Data.
+   * Gangguan Kawasan. Nama pelaku ada di kolom data pribadi (UNDUH_KOLOM_ADMIN).
    */
   pulbaket: function (M, s) {
     var a = alamat_(M, s), sekarang = new Date(), keg = {}, label = LABEL_SUMBER.pulbaket, baris = [];
@@ -997,7 +997,7 @@ var PENGIMPOR = {
           Number(q.terbakar) ? 'terbakar ' + q.terbakar + ' ha' : '', q.tutupan ? 'tutupan ' + q.tutupan : '', q.catatan || '']
           .filter(String).join('; ')
       }));
-      // Nama dan alamat orang hanya di kolom Nama pelaku dan Alamat (khusus admin di Unduh Data), tidak di Keterangan.
+      // Nama dan alamat orang hanya di kolom Nama pelaku dan Alamat (kolom data pribadi), tidak di Keterangan.
       orang.forEach(function (o, i) {
         if (!o.nama && !o.riwayat) return;
         baris.push(isiDM_(M, salin('tnr-' + q.kode + '-p' + (i + 1)), 'aktivitasmanusia.pelaku.', {
@@ -1238,7 +1238,7 @@ var PENGIMPOR = {
    * Tumbuhan dan Satwa (query atribut). Lembar "Pelaku" menjadi Aktivitas Manusia > Pelaku, satu baris per pelaku. Isian
    * yang tidak punya atribut di kategorinya (ATRIBUT_KAT_LK) masuk Keterangan. Kebakaran tahun yang sudah dimuat sumber
    * kebakaran lain (rekap karhut) dilewati agar satu kejadian tidak tercatat dua kali; awali catatan dengan
-   * "kebakaran=semua" untuk tetap memuatnya. Memuat nama pelaku: akses_unduh admin.
+   * "kebakaran=semua" untuk tetap memuatnya. Memuat nama pelaku: akses_unduh admin (berlaku bila UNDUH_BEDAKAN_PERAN = ya).
    */
   lk_arsip: function (M, s) {
     var a = alamat_(M, s)[0] || '';
@@ -1283,7 +1283,7 @@ var PENGIMPOR = {
       rr['Comment'] = r['Uraian singkat kejadian'] || '';
       hasil = hasil.concat(olahBarisEkspor_(M, rr, info('lka-' + idLk, hk, berkas, kunci), sekarang, zona));
     });
-    // pelaku: satu baris per orang (nama, umur, asal hanya untuk admin), titik dan waktu mengikuti kejadiannya
+    // pelaku: satu baris per orang (nama, umur, asal), titik dan waktu mengikuti kejadiannya
     bacaLembarLk_(ss, 'Pelaku').forEach(function (p, i) {
       var idLk = String(p['ID LK'] || '').trim(), r = kejadian[idLk];
       if (!r) return;

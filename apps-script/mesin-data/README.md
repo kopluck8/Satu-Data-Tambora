@@ -74,10 +74,14 @@ Hub mengirim `POST` berisi JSON (teks biasa, tanpa preflight CORS):
 
 **Login dan privasi**
 
-- Token adalah token sesi Tanya Data (login hub). Mesin Data memeriksanya ke Tanya Data (aksi `siapa`) dan menyimpan hasilnya 10 menit. Tanya Data versi lama tanpa aksi `siapa` tetap bisa dipakai; semua akun lalu dianggap pegawai.
-- Kolom di `UNDUH_KOLOM_ADMIN` (lembar Pengaturan) dan kolom `kolom_admin` per data di Katalog hanya ikut bagi akun admin. Nama kolom cocok bila sama atau diawali nama itu, dan bagian yang sama di kolom "Atribut lain" ikut dibuang. `UNDUH_KOLOM_SEMBUNYI` (bawaan: Kunci titik) tidak ikut bagi siapa pun.
-- Katalog `akses` = `pegawai`, `admin` (seluruh data khusus admin), atau `tidak`; `tampil` = `tidak` menyembunyikan data. Lembar kendali tidak pernah bisa diunduh.
-- Sumber di lembar Sumber yang `akses_unduh`-nya `admin` (atau `tidak`) dan mengikuti Rute tidak punya tab sendiri, jadi aksesnya berlaku per baris: baris dengan kolom Sumber bernama sumber itu (mis. rekap laporan kejadian 2026 di Rekap Temuan Gangguan Kawasan) hanya terlihat, terhitung, dan bisa dicari oleh akun admin. Katalog menyimpan ringkasan terpisah untuk akun pegawai, dan dihitung ulang otomatis bila daftar sumber khusus admin berubah.
+- Token adalah token sesi Tanya Data (login hub). Mesin Data memeriksanya ke Tanya Data (aksi `siapa`) dan menyimpan hasilnya 10 menit.
+- **Semua akun yang masuk melihat dan mengunduh data yang sama**, termasuk kolom data pribadi dan baris laporan kejadian (keputusan Deo, 29 November 2026). Pengaturan `UNDUH_BEDAKAN_PERAN` bernilai `tidak`; bila barisnya tidak ada, nilainya juga `tidak`.
+- `UNDUH_KOLOM_SEMBUNYI` (bawaan: Kunci titik) tidak ikut bagi siapa pun. Katalog `akses` = `tidak` atau `tampil` = `tidak` menyembunyikan data. Lembar kendali tidak pernah bisa diunduh.
+- Bila `UNDUH_BEDAKAN_PERAN` diisi `ya`, pembedaan admin dan pegawai menyala lagi:
+    - Kolom di `UNDUH_KOLOM_ADMIN` (lembar Pengaturan) dan kolom `kolom_admin` per data di Katalog hanya ikut bagi akun admin. Nama kolom cocok bila sama atau diawali nama itu, dan bagian yang sama di kolom "Atribut lain" ikut dibuang.
+    - Katalog `akses` = `admin` membuat seluruh data itu khusus admin.
+    - Sumber di lembar Sumber yang `akses_unduh`-nya `admin` (atau `tidak`) dan mengikuti Rute tidak punya tab sendiri, jadi aksesnya berlaku per baris: baris dengan kolom Sumber bernama sumber itu (mis. rekap laporan kejadian 2026 dan arsip laporan kejadian di Rekap Temuan Gangguan Kawasan) hanya terlihat, terhitung, dan bisa dicari oleh akun admin. Katalog selalu menyimpan ringkasan terpisah tanpa baris itu, dan dihitung ulang otomatis bila daftar sumber khusus admin berubah.
+    - Tanya Data versi lama tanpa aksi `siapa` membuat semua akun dianggap pegawai.
 - `UNDUH_INDUK_TANPA` (bawaan: `survei`) berisi induk yang tidak ditawarkan di Unduh Data: lembar survei metode teknis adalah bahan Kalkulator Teknis, bukan rekap.
 - Setiap unduhan dicatat di lembar **Log Unduhan** (waktu, akun, data, saringan, jumlah baris).
 
