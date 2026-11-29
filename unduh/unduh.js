@@ -31,7 +31,14 @@
     { judul: 'Zonasi Kawasan', url: PAGES + 'SMART_Report_generator/data/zonasi.geojson', berkas: 'zonasi_tn_tambora.geojson', ket: 'Zona pengelolaan dengan kode zona dan luas.' },
     { judul: 'Jalan dan Jalur', url: PAGES + 'SMART_Report_generator/data/jalur.geojson', berkas: 'jalan_dan_jalur_tn_tambora.geojson', ket: 'Jalur patroli, pendakian, eksplorasi, dan jalan lain.' },
     { judul: 'Jalur Patroli SMART 2026', url: PAGES + 'Dashboard_SMART_TNGunungTambora/data/jalur-patroli.geojson', berkas: 'jalur_patroli_smart_2026.geojson', ket: 'Lintasan tiap leg patroli dengan ST, mandat, resor, dan panjang jalur.' },
-    { judul: 'Areal Terbakar 2026', url: PAGES + 'Simulasi-API-Tambora/data/areal_terbakar.geojson', berkas: 'areal_terbakar_2026.geojson', ket: 'Delineasi areal terbakar dengan tanggal, resor, dan luas.' }
+    { judul: 'Areal Terbakar 2026', url: PAGES + 'Simulasi-API-Tambora/data/areal_terbakar.geojson', berkas: 'areal_terbakar_2026.geojson', ket: 'Delineasi areal terbakar musim berjalan dengan tanggal, resor, dan luas.' },
+    { judul: 'Areal Terbakar 2023–2026 per Bidang', url: PAGES + 'Simulasi-API-Tambora/data/areal_terbakar_bidang.geojson', berkas: 'areal_terbakar_bidang_2023_2026.geojson', ket: 'Semua bidang terbakar: rekap tahunan Balai 2023–2025 dan delineasi 2026, dengan tahun, bulan, zona, resor, dan luas. Rekap 2025 tidak mencatat bulan.' },
+    { judul: 'Areal Terbakar per Tahun per Resor 2023–2026', url: PAGES + 'Simulasi-API-Tambora/data/areal_terbakar_tahunan.geojson', berkas: 'areal_terbakar_tahunan_2023_2026.geojson', ket: 'Gabungan bidang terbakar tiap tahun di tiap resor (7 resor batas 2026), dengan luasnya.' },
+    { judul: 'Frekuensi Terbakar 2023–2026', url: PAGES + 'Simulasi-API-Tambora/data/areal_terbakar_frekuensi.geojson', berkas: 'frekuensi_terbakar_2023_2026.geojson', ket: 'Areal yang terbakar 1, 2, 3, atau 4 kali selama 2023–2026, dengan luasnya.' },
+    { judul: 'Titik Panas 2026', url: PAGES + 'Simulasi-API-Tambora/data/asal_api/titik_panas.geojson', berkas: 'titik_panas_2026.geojson', ket: 'Titik panas musim berjalan dari SiPongi dan NASA FIRMS, diperbarui harian: waktu WITA, satelit, tingkat kepercayaan, desa, dan tanda di dalam TN.' },
+    { judul: 'Titik Panas 2025', url: PAGES + 'Simulasi-API-Tambora/data/asal_api_2025/titik_panas.geojson', berkas: 'titik_panas_2025.geojson', ket: 'Arsip titik panas NASA FIRMS di sekitar TN: waktu WITA, satelit, tingkat kepercayaan, dan tanda di dalam TN.' },
+    { judul: 'Titik Panas 2024', url: PAGES + 'Simulasi-API-Tambora/data/asal_api_2024/titik_panas.geojson', berkas: 'titik_panas_2024.geojson', ket: 'Arsip titik panas NASA FIRMS di sekitar TN: waktu WITA, satelit, tingkat kepercayaan, dan tanda di dalam TN.' },
+    { judul: 'Titik Panas 2023', url: PAGES + 'Simulasi-API-Tambora/data/asal_api_2023/titik_panas.geojson', berkas: 'titik_panas_2023.geojson', ket: 'Arsip titik panas NASA FIRMS di sekitar TN: waktu WITA, satelit, tingkat kepercayaan, dan tanda di dalam TN.' }
   ];
   var IKON = {
     unduh: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M4 16.5v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>',
@@ -1079,6 +1086,7 @@
     if (n && (c[0][0] !== c[n - 1][0] || c[0][1] !== c[n - 1][1])) c.push([c[0][0], c[0][1]]);
     if (c.length < 4) return null;
     var l = luasBertanda(c);
+    if (!(l > 0 || l < 0)) return null;  // cincin tanpa luas (garis tipis sisa tumpang susun) tidak sah di Shapefile
     if (luar ? l > 0 : l < 0) c.reverse();
     return c;
   }
@@ -1099,14 +1107,15 @@
       return bagian.length ? { kelompok: 'garis', bagian: bagian } : null;
     }
     if (g.type === 'Polygon' || g.type === 'MultiPolygon') {
+      var buang = 0;
       (g.type === 'Polygon' ? [k] : k).forEach(function (p) {
         if (!Array.isArray(p)) return;
         var luar = cincin(p[0], true);
-        if (!luar) return;
+        if (!luar) { buang++; return; }
         bagian.push(luar);
-        for (var i = 1; i < p.length; i++) { var lubang = cincin(p[i], false); if (lubang) bagian.push(lubang); }
+        for (var i = 1; i < p.length; i++) { var lubang = cincin(p[i], false); if (lubang) bagian.push(lubang); else buang++; }
       });
-      return bagian.length ? { kelompok: 'poligon', bagian: bagian } : null;
+      return bagian.length ? { kelompok: 'poligon', bagian: bagian, buang: buang } : null;
     }
     return null;
   }
@@ -1305,21 +1314,35 @@
     return setShapefile(dasar, r.kolom, titik.map(function (t) { return { bentuk: { kelompok: 'titik', bagian: [[[t.x, t.y]]] }, nilai: t.row }; }));
   }
 
+  /** Properti bertingkat satu (mis. asli: { Bulan, Zona }) menjadi kolom sendiri (asli_Bulan, asli_Zona) agar terbaca di ArcGIS. */
+  function rataProperti(p) {
+    var o = {};
+    Object.keys(p || {}).forEach(function (k) {
+      var v = p[k];
+      if (v && typeof v === 'object' && !Array.isArray(v)) Object.keys(v).forEach(function (j) { o[k + '_' + j] = v[j]; });
+      else o[k] = v;
+    });
+    return o;
+  }
+
   /** Lapisan GeoJSON apa pun: atribut dari properti semua fitur, fitur tanpa bentuk dilewati. */
   function shapefileGeojson(gj, dasar) {
-    var fitur = gj && Array.isArray(gj.features) ? gj.features : [], kolom = [], ada = {}, daftar = [], lewat = 0;
-    fitur.forEach(function (f) {
-      Object.keys((f && f.properties) || {}).forEach(function (k) { if (!ada[k]) { ada[k] = true; kolom.push(k); } });
+    var fitur = gj && Array.isArray(gj.features) ? gj.features : [], kolom = [], ada = {}, daftar = [], lewat = 0, buang = 0;
+    var prop = fitur.map(function (f) { return rataProperti(f && f.properties); });
+    prop.forEach(function (p) {
+      Object.keys(p).forEach(function (k) { if (!ada[k]) { ada[k] = true; kolom.push(k); } });
     });
-    fitur.forEach(function (f) {
+    fitur.forEach(function (f, i) {
       var b = null;
       try { b = bentukShp(f && f.geometry); } catch (e) { b = null; }
       if (!b) { lewat++; return; }
-      var p = f.properties || {};
+      buang += b.buang || 0;
+      var p = prop[i];
       daftar.push({ bentuk: b, nilai: kolom.map(function (k) { return p[k] === null || p[k] === undefined ? '' : p[k]; }) });
     });
     var hasil = setShapefile(dasar, kolom, daftar);
     hasil.lewat = lewat;
+    hasil.buang = buang;
     return hasil;
   }
 
@@ -1365,7 +1388,8 @@
         var dasar = l.berkas.replace(/\.geojson$/, ''), s = shapefileGeojson(x[0], dasar);
         if (!s.berkas.length) throw new Error('lapisan ini tidak berisi bentuk yang bisa disimpan sebagai Shapefile');
         var isi = Object.keys(s.jumlah).map(function (k) { return angka(s.jumlah[k]) + ' ' + k; });
-        s.berkas.push({ nama: 'KETERANGAN.txt', isi: '﻿' + [l.judul, '', 'Sumber: ' + new URL(l.url, location.href).href, 'Isi: ' + daftarTeks(isi) + (s.lewat ? ' (' + s.lewat + ' fitur tanpa bentuk dilewati)' : ''), '']
+        s.berkas.push({ nama: 'KETERANGAN.txt', isi: '﻿' + [l.judul, '', 'Sumber: ' + new URL(l.url, location.href).href, 'Isi: ' + daftarTeks(isi) + (s.lewat ? ' (' + s.lewat + ' fitur tanpa bentuk dilewati)' : '') +
+          (s.buang ? ' (' + s.buang + ' bagian poligon tanpa luas dilewati)' : ''), '']
           .concat(catatanShp(s.dipotong, s.kolomLebih).slice(1).filter(function (t) { return t.indexOf('X dan Y') < 0; })).join('\r\n') + '\r\n' });
         simpanBerkas(zip(s.berkas), dasar + '.shp.zip');
         statusLapisan(l.judul + ': ' + daftarTeks(isi) + ' disimpan sebagai ' + dasar + '.shp.zip.');
