@@ -457,11 +457,29 @@ function isiDM_(M, b, hkey, nilai) {
   return b;
 }
 
-/** Tab tujuan (rute kategori pertama) untuk satu kunci kategori data model. */
+/**
+ * Tab tujuan (rute kategori pertama) untuk satu kunci kategori data model. Kategori induk yang tidak punya rute sendiri
+ * (misalnya "aktivitasmanusia." untuk baris laporan yang jenis kejadiannya tidak dikenali) masuk ke tab yang paling
+ * banyak dipakai kategori anaknya (Aktivitas Manusia: Rekap Temuan Gangguan Kawasan), agar barisnya tetap tercatat.
+ */
 function tujuanKategori_(M, hkey) {
-  var r = cariRute_(M, hkey, '', null)[0];
+  var r = cariRute_(M, hkey, '', null)[0] || ruteAnak_(M, hkey);
   if (!r) throw new Error('kategori ' + hkey + ' belum punya rute di lembar Rute');
   return { tab: r.tab, induk: r.induk };
+}
+
+/** Rute yang paling banyak dipakai kategori anak hkey (rute kategori biasa saja), atau null. */
+function ruteAnak_(M, hkey) {
+  var memo = M.memoRuteAnak || (M.memoRuteAnak = {});
+  if (memo.hasOwnProperty(hkey)) return memo[hkey];
+  var hitung = {}, terbaik = null, nTerbaik = 0;
+  M.rute.forEach(function (r) {
+    if (r.syaratAtribut || r.syarat.length || r.hkey === hkey || r.hkey.indexOf(hkey) !== 0) return;
+    var k = r.induk + '|' + r.tab;
+    hitung[k] = (hitung[k] || 0) + 1;
+    if (hitung[k] > nTerbaik) { nTerbaik = hitung[k]; terbaik = r; }
+  });
+  return (memo[hkey] = terbaik);
 }
 
 /** Kelompokkan baris per tab tujuan kategorinya lalu ganti baris milik sumber di tiap tab. */
@@ -1146,7 +1164,10 @@ var PENGIMPOR = {
    * "kategori=aktivitasmanusia.kebakaranhutandanlahan.". Bila kategorinya punya anak (misalnya "aktivitasmanusia."),
    * kategori tiap baris dicari dari isi sel yang sama dengan nama kategori anak (Pembalakan, Perburuan Satwa, ...),
    * atau dari kata yang biasa dipakai di laporan lama (SINONIM_KATEGORI: perambahan = Penggunaan Kawasan, dan
-   * seterusnya) di kolom kejadian/jenis/kategori. Baris yang tetap tidak dikenali masuk ke kategori induknya.
+   * seterusnya) di kolom kejadian/jenis/kategori. Baris yang tetap tidak dikenali masuk ke kategori induknya; bila
+   * induknya tidak punya rute sendiri (aktivitasmanusia.), barisnya masuk ke tab yang dipakai kebanyakan kategori anaknya
+   * (tujuanKategori_) dan jumlahnya disebut di kolom status. Baris seperti itu yang juga tanpa tanggal dan koordinat
+   * (misalnya baris jumlah di bawah tabel) dilewati.
    * Judul kolom yang sama dengan label atribut data model menjadi kolom atribut itu; kolom tanggal, waktu, resor, dan
    * koordinat dikenali; kolom lain masuk ke "Atribut lain" agar tidak ada isian yang hilang.
    */
@@ -1191,7 +1212,7 @@ var PENGIMPOR = {
       });
       return hasilTgl;
     };
-    var baris = [];
+    var baris = [], indukTanpaRute = !cariRute_(M, hkInduk, '', null).length, nInduk = 0, nLewat = 0;
     v.slice(iH + 1).forEach(function (r, ib) {
       if (!r.some(function (c) { return c !== '' && c !== null; })) return;
       var hk = hkInduk;
@@ -1203,6 +1224,10 @@ var PENGIMPOR = {
       // titik: kolom X/Y, atau teks koordinat laporan (DMS, derajat-menit, desimal koma, UTM 50S; lihat bacaKoordinat_)
       var tglIso = tanggalBaris(r), tt = titikBaris_(iX >= 0 ? r[iX] : '', iY >= 0 ? r[iY] : '', iKor >= 0 ? r[iKor] : '');
       var x = tt.x, y = tt.y;
+      if (hk === hkInduk && indukTanpaRute) {
+        if (!tglIso && x === '') { nLewat++; return; }
+        nInduk++;
+      }
       var b = { 'ID Observasi': s.kode + '-' + md5_(JSON.stringify(r.map(String))).slice(0, 12), 'Sumber': label };
       waktuBaku_(b, tglIso);
       if (iJam >= 0) b['Waktu'] = jamIso_(r[iJam], zona);
@@ -1227,7 +1252,13 @@ var PENGIMPOR = {
       b['Berkas'] = ss.getName() + ' / ' + sh.getName() + ' / baris ' + (iH + ib + 2); b['Diproses'] = sekarang;
       baris.push(b);
     });
-    return tulisDM_(M, label, baris);
+    var n = tulisDM_(M, label, baris), catatan = [];
+    if (nInduk) {
+      catatan.push(nInduk + ' baris dengan jenis kejadian yang tidak dikenali masuk ' + tujuanKategori_(M, hkInduk).tab + ' sebagai ' +
+        labelKategori_(M, hkInduk).join(' > ') + ' (di Unduh Data: Lainnya)');
+    }
+    if (nLewat) catatan.push(nLewat + ' baris tanpa tanggal, koordinat, dan jenis kejadian dilewati');
+    return catatan.length ? { n: n, catatan: catatan.join('; ') } : n;
   },
 
   /**
