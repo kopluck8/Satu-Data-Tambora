@@ -1,8 +1,9 @@
 /* Unduh Data · Satu Data Tambora.
    Daftar data dibaca dari aplikasi web Mesin Data (apps-script/mesin-data), spreadsheet tempat seluruh data
    Satu Data Tambora berkumpul. Susunannya mengikuti Garis Besar Peta Konsep Satu Data Tambora 2027:
-   induk data > kategori > sub data, dengan data pendukung terlipat di bawah induknya. Login memakai sesi Tanya Data (assets/gerbang.js); Mesin Data memeriksa token dan
-   peran pemakai ke Tanya Data, jadi kolom data pribadi hanya ikut terunduh oleh akun admin.
+   induk data > kategori > sub data, dengan data pendukung terlipat di bawah induknya. Login memakai sesi Tanya Data (assets/gerbang.js); Mesin Data memeriksa token ke
+   Tanya Data, dan semua akun yang masuk melihat data yang sama. Pembedaan admin dan pegawai hanya berlaku bila
+   dinyalakan di Mesin Data (Pengaturan UNDUH_BEDAKAN_PERAN); katalog memberi tahu lewat bedakan: true.
    Berkas Excel, CSV, GeoJSON, dan Shapefile disusun di browser (SheetJS dimuat hanya saat dibutuhkan).
    Alamat aplikasi web: window.SUMBER.UNDUH_DATA, atau baris berkunci "unduh_data" di tab Pengaturan Sheet konten.
    Tautan langsung: #tema=<kode induk> (mis. #tema=kehati), #data=<id sub data atau id tab lama>[,<id>], #peta. */
@@ -317,13 +318,13 @@
 
   /* ---------- kerangka halaman ---------- */
   function gambarHalaman() {
-    var k = S.kat, admin = k.peran === 'admin';
+    var k = S.kat, admin = k.peran === 'admin', bedakan = k.bedakan !== false;  // Mesin Data lama: selalu membedakan
     main.innerHTML =
       '<section class="pembuka">' +
         '<div><h1>Unduh Data</h1><p>Data Satu Data Tambora disusun mengikuti peta konsep: induk data, kategori, lalu sub data. Buka induknya, pilih sub data, saring bila perlu, lalu unduh sebagai Excel, CSV, GeoJSON, atau Shapefile. Lapisan peta ada di bagian bawah halaman.</p></div>' +
         '<div class="pembuka-meta">' +
           (k.diperbarui ? '<span class="lencana">Diperbarui <b>' + esc(tglId(k.diperbarui)) + '</b></span>' : '') +
-          '<span class="lencana' + (admin ? ' lencana--admin' : '') + '">' + esc(k.nama || 'Pegawai') + ' · ' + (admin ? 'Admin' : 'Pegawai') + '</span>' +
+          '<span class="lencana' + (bedakan && admin ? ' lencana--admin' : '') + '">' + esc(k.nama || 'Pegawai') + (bedakan ? ' · ' + (admin ? 'Admin' : 'Pegawai') : '') + '</span>' +
         '</div>' +
       '</section>' +
       '<div class="tata">' +
@@ -351,7 +352,9 @@
           '<button type="button" class="tombol tombol--utama" id="tombolUnduh" disabled>' + IKON.unduh + '<span id="tombolUnduhTeks">Unduh</span></button>' +
           '<div class="kemajuan" id="kemajuan" hidden><div class="kemajuan-jalur"><i id="kemajuanBatang"></i></div></div>' +
           '<p class="status" id="status" role="status" aria-live="polite"></p>' +
-          '<p class="catatan-admin">' + (admin ?
+          '<p class="catatan-admin">' + (!bedakan ?
+            '<b>Data pribadi:</b> berkas bisa memuat nama pelaku, nama pengguna lahan, dan sejenisnya. Simpan hanya untuk keperluan dinas dan jangan dibagikan ke luar kantor.' :
+            admin ?
             '<b>Akun admin:</b> kolom data pribadi (nama pelaku, nama pengguna lahan, dan sejenisnya) ikut terunduh. Simpan berkasnya hanya untuk keperluan dinas.' :
             '<b>Akun pegawai:</b> kolom data pribadi (nama pelaku, nama pengguna lahan, dan sejenisnya) tidak ikut terunduh. Data bertanda khusus admin hanya bisa diunduh akun admin.') + '</p>' +
           '<p class="atur-ulang"><button type="button" class="teks-tombol" id="aturUlang">Mulai dari awal</button></p>' +
@@ -924,17 +927,19 @@
       ['Unduhan Satu Data Tambora'],
       [],
       ['Diunduh', waktu + ' (waktu perangkat)'],
-      ['Oleh', (k.nama || '') + ' (' + (k.peran === 'admin' ? 'admin' : 'pegawai') + ')'],
+      ['Oleh', (k.nama || '') + (k.bedakan === false ? '' : ' (' + (k.peran === 'admin' ? 'admin' : 'pegawai') + ')')],
       ['Saringan', teksSaring(saring)],
       ['Susunan', 'Peta Konsep Satu Data Tambora: induk data > kategori > sub data'],
       ['Sumber', 'Mesin Data Satu Data Tambora, katalog diperbarui ' + tglId(k.diperbarui || '') + ' WITA'],
       ['Alamat', location.href.split('#')[0]]
     ];
-    var tabel = [['Induk', 'Kategori', 'Sub data', 'Baris', 'Saringan tidak berlaku', 'Kolom khusus admin yang tidak ikut', 'Keterangan']];
+    // kolom khusus admin hanya disebut bila ada yang tertahan (pembedaan peran menyala dan akun bukan admin)
+    var adaAdmin = hasil.some(function (r) { return r.khususAdmin.length; });
+    var tabel = [['Induk', 'Kategori', 'Sub data', 'Baris', 'Saringan tidak berlaku'].concat(adaAdmin ? ['Kolom khusus admin yang tidak ikut'] : [], ['Keterangan'])];
     hasil.forEach(function (r) {
       var cat = FORMAT_PETA[format] ? r.titikAda + ' titik berkoordinat' : '';
-      tabel.push([namaInduk(r.d), r.d.jenis === 'sub' ? r.d.kategori || '' : 'Data pendukung', r.judul, r.baris.length, r.diabaikan.map(namaFaset).join(', '),
-        r.khususAdmin.join(', '), [r.d.keterangan || '', cat].filter(String).join(' ')]);
+      tabel.push([namaInduk(r.d), r.d.jenis === 'sub' ? r.d.kategori || '' : 'Data pendukung', r.judul, r.baris.length, r.diabaikan.map(namaFaset).join(', ')]
+        .concat(adaAdmin ? [r.khususAdmin.join(', ')] : [], [[r.d.keterangan || '', cat].filter(String).join(' ')]));
     });
     var teks = umum.map(function (b) { return b.join(': '); }).concat([''], tabel.map(function (b) { return b.join(' | '); }));
     return { umum: umum, tabel: tabel, teks: teks };

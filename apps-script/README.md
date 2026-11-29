@@ -83,7 +83,7 @@ Akun yang sama dipakai untuk masuk ke seluruh situs Satu Data Tambora dan panel 
 |---|---|
 | `Username` | Singkat, tanpa spasi, misalnya NIP atau `deo.falsa`. Tidak membedakan huruf besar-kecil. |
 | `Nama` | Nama yang tampil di panel chat |
-| `Peran` | `pegawai` atau `admin`. Admin bisa membuka unduhan milik siapa pun, dan di tab Unduh Data ikut mengunduh kolom data pribadi (nama pelaku, nama pengguna lahan, dan sejenisnya). |
+| `Peran` | `pegawai` atau `admin`. Admin bisa membuka unduhan Tanya Data milik siapa pun. Di tab Unduh Data semua akun melihat data yang sama, kecuali pembedaan peran dinyalakan di Mesin Data (`UNDUH_BEDAKAN_PERAN`). |
 | `Aktif` | `Ya` atau `Tidak`. Ubah ke `Tidak` untuk menonaktifkan tanpa menghapus. |
 | `Batas harian` | Kosongkan untuk memakai batas bawaan (20 pertanyaan per hari) |
 | `Password baru` | Lihat di bawah. Kolom ini selalu kosong setelah diproses. |
@@ -142,7 +142,7 @@ Server Gemini kadang menolak permintaan saat sedang ramai (HTTP 503), terutama u
 
 ## Dipakai Mesin Data (Unduh Data)
 
-Tab Unduh Data mengambil data dari [Mesin Data](mesin-data/README.md), bukan dari Tanya Data. Mesin Data memeriksa token login hub ke aplikasi web ini lewat aksi `siapa` (jawabannya username, nama, dan peran) agar tahu apakah pemakai pegawai atau admin. Aksi `siapa` hanya menjawab untuk token sesi yang masih berlaku. Tanya Data yang belum diperbarui ke versi dengan aksi `siapa` tetap bisa dipakai; semua akun lalu dianggap pegawai.
+Tab Unduh Data mengambil data dari [Mesin Data](mesin-data/README.md), bukan dari Tanya Data. Mesin Data memeriksa token login hub ke aplikasi web ini lewat aksi `siapa` (jawabannya username, nama, dan peran). Aksi `siapa` hanya menjawab untuk token sesi yang masih berlaku. Semua akun yang masuk melihat data yang sama; peran baru dipakai bila pembedaan peran dinyalakan di Mesin Data (`UNDUH_BEDAKAN_PERAN` = `ya`). Tanya Data yang belum diperbarui ke versi dengan aksi `siapa` tetap bisa dipakai; bila pembedaan menyala, semua akun lalu dianggap pegawai.
 
 ## Memperbarui skrip
 
