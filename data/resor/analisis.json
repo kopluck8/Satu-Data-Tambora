@@ -1,26 +1,26 @@
 {
  "versi": 1,
- "diperbarui": "2026-10-31T19:58+08:00",
+ "diperbarui": "2026-12-23T11:38+08:00",
  "periode": {
   "awal": "2026-02-03",
-  "akhir": "2026-10-03",
+  "akhir": "2026-12-04",
   "tahun_awal": 2026
  },
  "sumber": {
   "smart": {
-   "drive": 2219,
-   "sheet": 5448,
+   "drive": 4059,
+   "sheet": 4610,
    "sheet_dari": "Google Sheets",
-   "observasi": 7667,
-   "dipakai": 3398,
-   "dalam_resor": 3346,
-   "luar_kawasan": 52,
+   "observasi": 8669,
+   "dipakai": 4400,
+   "dalam_resor": 4314,
+   "luar_kawasan": 86,
    "tanpa_koordinat": 0
   },
   "jalur": {
-   "leg": 92,
-   "km_total": 2950.2,
-   "km_dalam": 786.8
+   "leg": 223,
+   "km_total": 7400.2,
+   "km_dalam": 1555.2
   },
   "terbakar": {
    "tersedia": true,
@@ -88,12 +88,12 @@
  ],
  "tn": {
   "luas_ha": 78686.8,
-  "observasi": 3346,
-  "hari_patroli": 103,
-  "km_jalur": 786.8,
+  "observasi": 4314,
+  "hari_patroli": 130,
+  "km_jalur": 1555.2,
   "sel": 861,
-  "sel_terjamah": 299,
-  "cakupan_pct": 34.7,
+  "sel_terjamah": 344,
+  "cakupan_pct": 40.0,
   "terbakar": {
    "ha": 24288.6,
    "pct": 30.9
@@ -103,13 +103,13 @@
     "id": "karhut",
     "peringkat": 3,
     "resor": 7,
-    "temuan": 50
+    "temuan": 89
    },
    {
     "id": "rambah",
     "peringkat": 2,
     "resor": 5,
-    "temuan": 43
+    "temuan": 49
    },
    {
     "id": "buru",
@@ -121,25 +121,25 @@
     "id": "kayu",
     "peringkat": 1,
     "resor": 4,
-    "temuan": 21
+    "temuan": 31
    },
    {
     "id": "ternak",
     "peringkat": 1,
     "resor": 5,
-    "temuan": 15
+    "temuan": 18
    },
    {
     "id": "invasif",
     "peringkat": 1,
     "resor": 3,
-    "temuan": 6
+    "temuan": 8
    },
    {
     "id": "tanpaizin",
     "peringkat": 1,
     "resor": 2,
-    "temuan": 3
+    "temuan": 4
    },
    {
     "id": "jalan",
@@ -150,21 +150,21 @@
   ],
   "status_ancaman": 2,
   "laju_rata": {
-   "karhut": 2.72,
-   "rambah": 2.34,
-   "buru": 0.43,
-   "kayu": 1.14,
-   "ternak": 0.82,
-   "invasif": 0.33,
-   "tanpaizin": 0.16,
-   "jalan": 0.11
+   "karhut": 3.84,
+   "rambah": 2.11,
+   "buru": 0.34,
+   "kayu": 1.34,
+   "ternak": 0.78,
+   "invasif": 0.34,
+   "tanpaizin": 0.17,
+   "jalan": 0.09
   },
   "satwa": {
-   "rekaman": 681,
-   "S": 94,
-   "H": 3.65,
-   "E": 0.8,
-   "dilindungi": 14,
+   "rekaman": 860,
+   "S": 85,
+   "H": 3.61,
+   "E": 0.81,
+   "dilindungi": 12,
    "terancam": 4,
    "kunci": [
     {
@@ -176,15 +176,36 @@
     {
      "nama": "Elang flores",
      "ilmiah": "Nisaetus floris",
-     "rekaman": 4,
-     "sel": 3
+     "rekaman": 7,
+     "sel": 6
     }
    ],
    "penting": [
     {
      "nama": "Nuri Pipi Merah",
      "ilmiah": "Geoffroyus geoffroyi",
-     "n": 74,
+     "n": 85,
+     "dilindungi": true,
+     "iucn": "LC"
+    },
+    {
+     "nama": "Monyet Ekor Panjang",
+     "ilmiah": "Macaca fascicularis",
+     "n": 19,
+     "dilindungi": false,
+     "iucn": "EN"
+    },
+    {
+     "nama": "Cekakak Tunggir Putih",
+     "ilmiah": "Caridonax fulgidus",
+     "n": 16,
+     "dilindungi": true,
+     "iucn": "LC"
+    },
+    {
+     "nama": "Opior wallacea",
+     "ilmiah": "Heleia wallacei",
+     "n": 16,
      "dilindungi": true,
      "iucn": "LC"
     },
@@ -196,57 +217,36 @@
      "iucn": "VU"
     },
     {
-     "nama": "Monyet Ekor Panjang",
-     "ilmiah": "Macaca fascicularis",
-     "n": 11,
-     "dilindungi": false,
+     "nama": "Elang Flores",
+     "ilmiah": "Nisaetus floris",
+     "n": 7,
+     "dilindungi": true,
      "iucn": "EN"
-    },
-    {
-     "nama": "Opior wallacea",
-     "ilmiah": "Heleia wallacei",
-     "n": 10,
-     "dilindungi": true,
-     "iucn": "LC"
-    },
-    {
-     "nama": "Cekakak Tunggir Putih",
-     "ilmiah": "Caridonax fulgidus",
-     "n": 9,
-     "dilindungi": true,
-     "iucn": "LC"
     },
     {
      "nama": "Elang Ular Jari Pendek",
      "ilmiah": "Circaetus gallicus",
-     "n": 4,
-     "dilindungi": true,
-     "iucn": "LC"
-    },
-    {
-     "nama": "Elang Flores",
-     "ilmiah": "Nisaetus floris",
-     "n": 4,
-     "dilindungi": true,
-     "iucn": "EN"
-    },
-    {
-     "nama": "Alap-alap Sapi",
-     "ilmiah": "Falco moluccensis",
-     "n": 3,
+     "n": 6,
      "dilindungi": true,
      "iucn": "LC"
     },
     {
      "nama": "Elang Bondol",
      "ilmiah": "Haliastur indus",
-     "n": 3,
+     "n": 5,
      "dilindungi": true,
      "iucn": "LC"
     },
     {
      "nama": "Sikep Madu Asia",
      "ilmiah": "Pernis ptilorhynchus",
+     "n": 4,
+     "dilindungi": true,
+     "iucn": "LC"
+    },
+    {
+     "nama": "Gosong Kaki Merah",
+     "ilmiah": "Megapodius reinwardt",
      "n": 2,
      "dilindungi": true,
      "iucn": "LC"
@@ -261,20 +261,6 @@
     {
      "nama": "Elang-alap nusatenggara",
      "ilmiah": "Accipiter sylvestris",
-     "n": 1,
-     "dilindungi": true,
-     "iucn": "LC"
-    },
-    {
-     "nama": "Alap-alap Australia",
-     "ilmiah": "Falco longipennis",
-     "n": 1,
-     "dilindungi": true,
-     "iucn": "LC"
-    },
-    {
-     "nama": "Gosong Kaki Merah",
-     "ilmiah": "Megapodius reinwardt",
      "n": 1,
      "dilindungi": true,
      "iucn": "LC"
@@ -308,39 +294,39 @@
     ]
    ],
    "upaya": {
-    "hari_patroli": 49,
-    "km_jalur": 495.5,
+    "hari_patroli": 65,
+    "km_jalur": 737.2,
     "sel": 203,
-    "sel_terjamah": 111,
-    "cakupan_pct": 54.7,
-    "observasi": 1050,
-    "observasi_tepi": 33,
+    "sel_terjamah": 123,
+    "cakupan_pct": 60.6,
+    "observasi": 1450,
+    "observasi_tepi": 45,
     "indikatif": false
    },
    "kategori": [
     [
      "Tumbuhan",
-     737
+     1005
     ],
     [
      "Satwa Liar",
-     141
+     190
     ],
     [
      "Ground Check",
-     96
-    ],
-    [
-     "Aktivitas Manusia",
-     37
+     127
     ],
     [
      "Fitur",
-     35
+     61
+    ],
+    [
+     "Aktivitas Manusia",
+     61
     ],
     [
      "Spesies invasif",
-     4
+     6
     ]
    ],
    "bulanan": [
@@ -356,8 +342,8 @@
     ],
     [
      "2026-04",
-     178,
-     7
+     239,
+     9
     ],
     [
      "2026-05",
@@ -386,8 +372,18 @@
     ],
     [
      "2026-10",
-     64,
-     1
+     239,
+     20
+    ],
+    [
+     "2026-11",
+     164,
+     2
+    ],
+    [
+     "2026-12",
+     0,
+     0
     ]
    ],
    "terbakar": {
@@ -397,11 +393,11 @@
    "ancaman": [
     {
      "id": "karhut",
-     "temuan": 20,
+     "temuan": 39,
      "indikasi": 0,
-     "sel": 13,
-     "laju": 4.08,
-     "rasio": 1.5,
+     "sel": 18,
+     "laju": 6.0,
+     "rasio": 1.56,
      "lingkup": {
       "nilai": 3,
       "pct": 55.1,
@@ -412,7 +408,7 @@
       "alasan": [
        "api di savana umumnya membakar rumput dan lapisan bawah",
        "55% luas resor terbakar musim ini",
-       "api masuk ekosistem hutan/pegunungan (Hutan Musim; Ilalang, teride, cemara)"
+       "api masuk ekosistem hutan/pegunungan (Hutan Musim; Hutan musim tropis)"
       ]
      },
      "ketakpulihan": {
@@ -426,10 +422,10 @@
       "delineasi",
       "Kajian"
      ],
-     "aktif": 8,
-     "tindak_lanjut": 17,
-     "terakhir": "2026-09-30",
-     "rincian": "8 kejadian masih menyala saat ditemukan; vegetasi: savana/padang rumput (13), hutan/pegunungan (2); 9 disebabkan manusia"
+     "aktif": 20,
+     "tindak_lanjut": 34,
+     "terakhir": "2026-11-04",
+     "rincian": "20 kejadian masih menyala saat ditemukan; vegetasi: savana/padang rumput (17), hutan/pegunungan (3); 12 disebabkan manusia"
     },
     {
      "id": "rambah",
@@ -497,15 +493,15 @@
     },
     {
      "id": "ternak",
-     "temuan": 7,
+     "temuan": 8,
      "indikasi": 0,
-     "sel": 6,
-     "laju": 1.43,
-     "rasio": 1.75,
+     "sel": 7,
+     "laju": 1.23,
+     "rasio": 1.59,
      "lingkup": {
       "nilai": 1,
-      "pct": 5.4,
-      "dasar": "temuan di 6 dari 111 sel grid 1 km yang dipatroli"
+      "pct": 5.7,
+      "dasar": "temuan di 7 dari 123 sel grid 1 km yang dipatroli"
      },
      "keparahan": {
       "nilai": 2,
@@ -525,25 +521,25 @@
      "aktif": 0,
      "tindak_lanjut": 0,
      "terakhir": "2026-10-01",
-     "rincian": "7 lokasi ternak dilepas di dalam kawasan"
+     "rincian": "8 lokasi ternak dilepas di dalam kawasan"
     },
     {
      "id": "invasif",
-     "temuan": 4,
+     "temuan": 6,
      "indikasi": 0,
-     "sel": 1,
-     "laju": 0.82,
-     "rasio": 2.5,
+     "sel": 3,
+     "laju": 0.92,
+     "rasio": 2.68,
      "lingkup": {
       "nilai": 1,
-      "pct": 0.9,
-      "dasar": "temuan di 1 dari 111 sel grid 1 km yang dipatroli"
+      "pct": 2.4,
+      "dasar": "temuan di 3 dari 123 sel grid 1 km yang dipatroli"
      },
      "keparahan": {
       "nilai": 3,
       "alasan": [
        "menekan tumbuhan asli di areal terbuka",
-       "laju temuan 2,5× rata-rata TN"
+       "laju temuan 2,7× rata-rata TN"
       ]
      },
      "ketakpulihan": {
@@ -557,25 +553,26 @@
      ],
      "aktif": 0,
      "tindak_lanjut": 0,
-     "terakhir": "2026-05-19",
-     "rincian": "jenis: Kerinyuh, Tembelekan"
+     "terakhir": "2026-11-24",
+     "rincian": "jenis: Kerinyuh, Tembelekan, jarakmerahjatrophagossypifolia"
     },
     {
      "id": "tanpaizin",
-     "temuan": 2,
+     "temuan": 3,
      "indikasi": 0,
-     "sel": 2,
-     "laju": 0.41,
-     "rasio": 2.5,
+     "sel": 3,
+     "laju": 0.46,
+     "rasio": 2.68,
      "lingkup": {
       "nilai": 1,
-      "pct": 1.8,
-      "dasar": "temuan di 2 dari 111 sel grid 1 km yang dipatroli"
+      "pct": 2.4,
+      "dasar": "temuan di 3 dari 123 sel grid 1 km yang dipatroli"
      },
      "keparahan": {
-      "nilai": 1,
+      "nilai": 2,
       "alasan": [
-       "dampak langsung kecil (sampah, api unggun, gangguan satwa)"
+       "dampak langsung kecil (sampah, api unggun, gangguan satwa)",
+       "laju temuan 2,7× rata-rata TN"
       ]
      },
      "ketakpulihan": {
@@ -589,53 +586,53 @@
      ],
      "aktif": 0,
      "tindak_lanjut": 1,
-     "terakhir": "2026-09-15",
-     "rincian": "8 orang diperiksa"
+     "terakhir": "2026-10-27",
+     "rincian": "10 orang diperiksa"
     }
    ],
    "status_ancaman": 2,
    "temuan_terbaru": [
     {
-     "tanggal": "2026-10-01",
-     "jenis": "ternak",
-     "tipe": "Pengembalaan Ternak",
+     "tanggal": "2026-11-24",
+     "jenis": "invasif",
+     "tipe": "tumbuhan Bawah",
      "aktif": false,
      "n": 1
     },
     {
-     "tanggal": "2026-09-30",
-     "jenis": "karhut",
-     "tipe": "bekas kebakaran",
-     "aktif": false,
-     "n": 1
-    },
-    {
-     "tanggal": "2026-09-29",
+     "tanggal": "2026-11-04",
      "jenis": "karhut",
      "tipe": "masih terbakar",
      "aktif": true,
-     "n": 4
+     "n": 1
     },
     {
-     "tanggal": "2026-09-15",
+     "tanggal": "2026-10-30",
      "jenis": "karhut",
      "tipe": "bekas kebakaran",
      "aktif": false,
-     "n": 3
+     "n": 1
     },
     {
-     "tanggal": "2026-09-15",
+     "tanggal": "2026-10-29",
+     "jenis": "karhut",
+     "tipe": "masih terbakar",
+     "aktif": true,
+     "n": 11
+    },
+    {
+     "tanggal": "2026-10-27",
+     "jenis": "karhut",
+     "tipe": "bekas kebakaran",
+     "aktif": false,
+     "n": 6
+    },
+    {
+     "tanggal": "2026-10-27",
      "jenis": "tanpaizin",
      "tipe": "pengunjung tanpa izin (WNI)",
      "aktif": false,
-     "n": 2
-    },
-    {
-     "tanggal": "2026-09-15",
-     "jenis": "karhut",
-     "tipe": "masih terbakar",
-     "aktif": true,
-     "n": 2
+     "n": 1
     }
    ],
    "lq": {
@@ -645,36 +642,43 @@
     "gangguan": 0.816
    },
    "satwa": {
-    "rekaman": 141,
-    "teridentifikasi": 136,
-    "S": 36,
-    "H": 3.14,
-    "E": 0.88,
+    "rekaman": 190,
+    "teridentifikasi": 183,
+    "S": 43,
+    "H": 3.26,
+    "E": 0.87,
     "teratas": [
      {
       "nama": "Kirik-kirik australia",
       "ilmiah": "Merops ornatus",
-      "n": 17,
+      "n": 24,
       "dilindungi": false,
       "iucn": "LC"
      },
      {
       "nama": "Ayam Hutan Hijau",
       "ilmiah": "Gallus varius",
-      "n": 11,
-      "dilindungi": false,
-      "iucn": "LC"
-     },
-     {
-      "nama": "Cikukua tanduk",
-      "ilmiah": "Philemon buceroides",
-      "n": 11,
+      "n": 16,
       "dilindungi": false,
       "iucn": "LC"
      },
      {
       "nama": "Cucak kutilang",
       "ilmiah": "Pycnonotus aurigaster",
+      "n": 14,
+      "dilindungi": false,
+      "iucn": "LC"
+     },
+     {
+      "nama": "Cikukua tanduk",
+      "ilmiah": "Philemon buceroides",
+      "n": 12,
+      "dilindungi": false,
+      "iucn": "LC"
+     },
+     {
+      "nama": "Cekakak Sungai",
+      "ilmiah": "Todiramphus chloris",
       "n": 11,
       "dilindungi": false,
       "iucn": "LC"
@@ -685,27 +689,20 @@
       "n": 10,
       "dilindungi": false,
       "iucn": "LC"
-     },
-     {
-      "nama": "cekakaksungaitodiramphuschloris",
-      "ilmiah": "",
-      "n": 8,
-      "dilindungi": false,
-      "iucn": ""
      }
     ],
     "penting": [
      {
       "nama": "Nuri Pipi Merah",
       "ilmiah": "Geoffroyus geoffroyi",
-      "n": 7,
+      "n": 10,
       "dilindungi": true,
       "iucn": "LC"
      },
      {
       "nama": "Elang Ular Jari Pendek",
       "ilmiah": "Circaetus gallicus",
-      "n": 3,
+      "n": 5,
       "dilindungi": true,
       "iucn": "LC"
      },
@@ -717,6 +714,20 @@
       "iucn": "EN"
      },
      {
+      "nama": "Monyet Ekor Panjang",
+      "ilmiah": "Macaca fascicularis",
+      "n": 2,
+      "dilindungi": false,
+      "iucn": "EN"
+     },
+     {
+      "nama": "Cekakak Tunggir Putih",
+      "ilmiah": "Caridonax fulgidus",
+      "n": 1,
+      "dilindungi": true,
+      "iucn": "LC"
+     },
+     {
       "nama": "Elang Bondol",
       "ilmiah": "Haliastur indus",
       "n": 1,
@@ -724,8 +735,8 @@
       "iucn": "LC"
      }
     ],
-    "dilindungi": 4,
-    "terancam": 1,
+    "dilindungi": 5,
+    "terancam": 2,
     "kunci": [
      {
       "nama": "Rusa timor",
@@ -743,49 +754,49 @@
     "belum_tercatat_status": []
    },
    "tumbuhan": {
-    "rekaman": 737,
-    "S": 48,
+    "rekaman": 1005,
+    "S": 56,
     "teratas": [
      {
       "nama": "Malaka",
       "ilmiah": "Phyllanthus emblica",
-      "n": 91
+      "n": 118
      },
      {
       "nama": "Kesambi",
       "ilmiah": "Schleichera oleosa",
-      "n": 76
+      "n": 97
      },
      {
       "nama": "Weru",
       "ilmiah": "Albizia procera",
-      "n": 56
+      "n": 74
      },
      {
       "nama": "Ketimunan",
       "ilmiah": "Timonius timon",
-      "n": 53
+      "n": 74
      },
      {
       "nama": "Legaran",
       "ilmiah": "Alstonia spectabilis",
-      "n": 41
+      "n": 52
      },
      {
-      "nama": "Walikukun",
-      "ilmiah": "Schoutenia ovata",
-      "n": 39
+      "nama": "Mahang",
+      "ilmiah": "Macaranga tanarius",
+      "n": 49
      }
     ]
    },
    "ekosistem": [
     [
      "Savana",
-     24
+     34
     ],
     [
      "Hutan pamah",
-     24
+     29
     ],
     [
      "Padang rumput",
@@ -794,20 +805,24 @@
     [
      "Hutan pegunungan atas",
      1
+    ],
+    [
+     "Hutan pegunungan bawah",
+     1
     ]
    ],
    "tutupan": [
     [
      "Savana/padang rumput",
-     29
+     39
     ],
     [
      "Hutan monsun",
-     10
+     14
     ],
     [
      "Semak",
-     5
+     6
     ],
     [
      "Lahan terbuka",
@@ -826,17 +841,18 @@
    ],
    "invasif": [
     "Kerinyuh",
-    "Tembelekan"
+    "Tembelekan",
+    "jarakmerahjatrophagossypifolia"
    ],
-   "hhbk": 2,
-   "indikasi": 6,
+   "hhbk": 3,
+   "indikasi": 8,
    "masyarakat": {
     "kegiatan": 0,
     "jenis": []
    },
    "potensi": {
     "pengawetan": {
-     "skor": 2.67,
+     "skor": 3.0,
      "tingkat": 3,
      "indikator": [
       {
@@ -853,8 +869,8 @@
       },
       {
        "nama": "Jenis satwa dilindungi/terancam tercatat",
-       "nilai": 4,
-       "skor": 3,
+       "nilai": 6,
+       "skor": 4,
        "ket": "Permen LHK P.106/2018 atau IUCN CR/EN/VU, patroli SMART"
       }
      ]
@@ -908,7 +924,7 @@
      ]
     },
     "total": {
-     "skor": 2.78,
+     "skor": 2.89,
      "tingkat": 3
     }
    },
@@ -943,35 +959,35 @@
     ]
    ],
    "upaya": {
-    "hari_patroli": 32,
-    "km_jalur": 137.7,
+    "hari_patroli": 49,
+    "km_jalur": 168.8,
     "sel": 176,
-    "sel_terjamah": 53,
-    "cakupan_pct": 30.1,
-    "observasi": 553,
-    "observasi_tepi": 29,
+    "sel_terjamah": 54,
+    "cakupan_pct": 30.7,
+    "observasi": 823,
+    "observasi_tepi": 43,
     "indikatif": false
    },
    "kategori": [
     [
      "Tumbuhan",
-     381
+     564
     ],
     [
      "Satwa Liar",
-     77
+     129
     ],
     [
      "Ground Check",
-     54
+     64
     ],
     [
      "Fitur",
-     22
+     33
     ],
     [
      "Aktivitas Manusia",
-     18
+     32
     ],
     [
      "Spesies invasif",
@@ -1016,12 +1032,22 @@
     ],
     [
      "2026-09",
-     61,
-     7
+     70,
+     9
     ],
     [
      "2026-10",
-     0,
+     68,
+     5
+    ],
+    [
+     "2026-11",
+     154,
+     2
+    ],
+    [
+     "2026-12",
+     39,
      0
     ]
    ],
@@ -1032,26 +1058,27 @@
    "ancaman": [
     {
      "id": "karhut",
-     "temuan": 9,
+     "temuan": 15,
      "indikasi": 0,
-     "sel": 7,
-     "laju": 2.81,
-     "rasio": 1.03,
+     "sel": 9,
+     "laju": 3.06,
+     "rasio": 0.8,
      "lingkup": {
       "nilai": 3,
       "pct": 34.4,
       "dasar": "34% luas resor terbakar sejak awal musim (delineasi)"
      },
      "keparahan": {
-      "nilai": 3,
+      "nilai": 4,
       "alasan": [
        "api di savana umumnya membakar rumput dan lapisan bawah",
-       "34% luas resor terbakar musim ini"
+       "34% luas resor terbakar musim ini",
+       "api masuk ekosistem hutan/pegunungan (Ekosistem Hutan Daratan Rendah)"
       ]
      },
      "ketakpulihan": {
-      "nilai": 2,
-      "alasan": "savana tumbuh kembali, tetapi kebakaran berulang menghambat suksesi (6–20 tahun)"
+      "nilai": 3,
+      "alasan": "hutan pamah/pegunungan yang terbakar butuh 21–100 tahun untuk pulih"
      },
      "magnitudo": 3,
      "peringkat": 3,
@@ -1060,27 +1087,27 @@
       "delineasi",
       "Kajian"
      ],
-     "aktif": 4,
+     "aktif": 5,
      "tindak_lanjut": 7,
-     "terakhir": "2026-09-21",
-     "rincian": "4 kejadian masih menyala saat ditemukan; vegetasi: savana/padang rumput (7); 7 disebabkan manusia"
+     "terakhir": "2026-10-28",
+     "rincian": "5 kejadian masih menyala saat ditemukan; vegetasi: savana/padang rumput (10), hutan/pegunungan (1); 11 disebabkan manusia"
     },
     {
      "id": "rambah",
-     "temuan": 0,
+     "temuan": 1,
      "indikasi": 0,
-     "sel": 0,
-     "laju": null,
-     "rasio": null,
+     "sel": 1,
+     "laju": 0.2,
+     "rasio": 0.1,
      "lingkup": {
       "nilai": 2,
-      "pct": null,
-      "dasar": "belum ada temuan pada periode ini; Sedang karena tercantum sebagai ancaman utama resor dalam Laporan Kajian (data gangguan 2021–2026)"
+      "pct": 1.9,
+      "dasar": "temuan di 1 dari 54 sel grid 1 km yang dipatroli; dinaikkan ke Sedang karena tercantum sebagai ancaman utama resor dalam Laporan Kajian (data gangguan 2021–2026)"
      },
      "keparahan": {
       "nilai": 3,
       "alasan": [
-       "tutupan asli hilang seluruhnya di areal garapan (nilai bawaan; belum ada temuan SMART pada periode ini)"
+       "tutupan asli hilang seluruhnya di areal garapan"
       ]
      },
      "ketakpulihan": {
@@ -1090,24 +1117,25 @@
      "magnitudo": 2,
      "peringkat": 2,
      "sumber": [
+      "SMART",
       "Kajian"
      ],
-     "aktif": 0,
-     "tindak_lanjut": 0,
-     "terakhir": "",
-     "rincian": ""
+     "aktif": 1,
+     "tindak_lanjut": 1,
+     "terakhir": "2026-11-26",
+     "rincian": "modus: ganti rugi"
     },
     {
      "id": "buru",
      "temuan": 1,
      "indikasi": 0,
      "sel": 1,
-     "laju": 0.31,
-     "rasio": 0.72,
+     "laju": 0.2,
+     "rasio": 0.59,
      "lingkup": {
       "nilai": 2,
       "pct": 1.9,
-      "dasar": "temuan di 1 dari 53 sel grid 1 km yang dipatroli; dinaikkan ke Sedang karena tercantum sebagai ancaman utama resor dalam Laporan Kajian (data gangguan 2021–2026)"
+      "dasar": "temuan di 1 dari 54 sel grid 1 km yang dipatroli; dinaikkan ke Sedang karena tercantum sebagai ancaman utama resor dalam Laporan Kajian (data gangguan 2021–2026)"
      },
      "keparahan": {
       "nilai": 3,
@@ -1136,12 +1164,12 @@
      "temuan": 1,
      "indikasi": 0,
      "sel": 1,
-     "laju": 0.31,
-     "rasio": 0.27,
+     "laju": 0.2,
+     "rasio": 0.15,
      "lingkup": {
       "nilai": 1,
       "pct": 1.9,
-      "dasar": "temuan di 1 dari 53 sel grid 1 km yang dipatroli"
+      "dasar": "temuan di 1 dari 54 sel grid 1 km yang dipatroli"
      },
      "keparahan": {
       "nilai": 1,
@@ -1165,15 +1193,15 @@
     },
     {
      "id": "ternak",
-     "temuan": 4,
+     "temuan": 6,
      "indikasi": 0,
-     "sel": 3,
-     "laju": 1.25,
-     "rasio": 1.53,
+     "sel": 4,
+     "laju": 1.22,
+     "rasio": 1.58,
      "lingkup": {
       "nilai": 1,
-      "pct": 5.7,
-      "dasar": "temuan di 3 dari 53 sel grid 1 km yang dipatroli"
+      "pct": 7.4,
+      "dasar": "temuan di 4 dari 54 sel grid 1 km yang dipatroli"
      },
      "keparahan": {
       "nilai": 2,
@@ -1192,20 +1220,20 @@
      ],
      "aktif": 0,
      "tindak_lanjut": 0,
-     "terakhir": "2026-06-30",
-     "rincian": "4 lokasi ternak dilepas di dalam kawasan"
+     "terakhir": "2026-11-12",
+     "rincian": "6 lokasi ternak dilepas di dalam kawasan"
     },
     {
      "id": "invasif",
      "temuan": 1,
      "indikasi": 0,
      "sel": 1,
-     "laju": 0.31,
-     "rasio": 0.96,
+     "laju": 0.2,
+     "rasio": 0.59,
      "lingkup": {
       "nilai": 1,
       "pct": 1.9,
-      "dasar": "temuan di 1 dari 53 sel grid 1 km yang dipatroli"
+      "dasar": "temuan di 1 dari 54 sel grid 1 km yang dipatroli"
      },
      "keparahan": {
       "nilai": 2,
@@ -1231,44 +1259,44 @@
    "status_ancaman": 2,
    "temuan_terbaru": [
     {
-     "tanggal": "2026-09-21",
-     "jenis": "karhut",
-     "tipe": "bekas kebakaran",
-     "aktif": false,
-     "n": 1
-    },
-    {
-     "tanggal": "2026-09-17",
-     "jenis": "karhut",
-     "tipe": "bekas kebakaran",
-     "aktif": false,
-     "n": 1
-    },
-    {
-     "tanggal": "2026-09-16",
-     "jenis": "karhut",
-     "tipe": "masih terbakar",
+     "tanggal": "2026-11-26",
+     "jenis": "rambah",
+     "tipe": "ladang",
      "aktif": true,
      "n": 1
     },
     {
-     "tanggal": "2026-09-09",
-     "jenis": "karhut",
-     "tipe": "masih terbakar",
-     "aktif": true,
-     "n": 2
-    },
-    {
-     "tanggal": "2026-09-07",
-     "jenis": "karhut",
-     "tipe": "bekas kebakaran",
-     "aktif": false,
-     "n": 2
-    },
-    {
-     "tanggal": "2026-06-30",
+     "tanggal": "2026-11-12",
      "jenis": "ternak",
      "tipe": "Pengembalaan Ternak",
+     "aktif": false,
+     "n": 1
+    },
+    {
+     "tanggal": "2026-10-28",
+     "jenis": "karhut",
+     "tipe": "bekas kebakaran",
+     "aktif": false,
+     "n": 1
+    },
+    {
+     "tanggal": "2026-10-11",
+     "jenis": "karhut",
+     "tipe": "bekas kebakaran",
+     "aktif": false,
+     "n": 1
+    },
+    {
+     "tanggal": "2026-10-02",
+     "jenis": "karhut",
+     "tipe": "masih terbakar",
+     "aktif": true,
+     "n": 1
+    },
+    {
+     "tanggal": "2026-10-01",
+     "jenis": "karhut",
+     "tipe": "bekas kebakaran",
      "aktif": false,
      "n": 1
     }
@@ -1280,18 +1308,39 @@
     "gangguan": 1.095
    },
    "satwa": {
-    "rekaman": 77,
-    "teridentifikasi": 72,
-    "S": 26,
-    "H": 2.89,
-    "E": 0.89,
+    "rekaman": 129,
+    "teridentifikasi": 120,
+    "S": 37,
+    "H": 3.1,
+    "E": 0.86,
     "teratas": [
+     {
+      "nama": "Kirik-kirik australia",
+      "ilmiah": "Merops ornatus",
+      "n": 19,
+      "dilindungi": false,
+      "iucn": "LC"
+     },
      {
       "nama": "Cikukua tanduk",
       "ilmiah": "Philemon buceroides",
+      "n": 13,
+      "dilindungi": false,
+      "iucn": "LC"
+     },
+     {
+      "nama": "Walet tenggara",
+      "ilmiah": "Collocalia sumbawae",
       "n": 10,
       "dilindungi": false,
       "iucn": "LC"
+     },
+     {
+      "nama": "Burung",
+      "ilmiah": "",
+      "n": 8,
+      "dilindungi": false,
+      "iucn": ""
      },
      {
       "nama": "Ayam Hutan Hijau",
@@ -1301,31 +1350,10 @@
       "iucn": "LC"
      },
      {
-      "nama": "Kirik-kirik australia",
-      "ilmiah": "Merops ornatus",
+      "nama": "Nuri Pipi Merah",
+      "ilmiah": "Geoffroyus geoffroyi",
       "n": 7,
-      "dilindungi": false,
-      "iucn": "LC"
-     },
-     {
-      "nama": "Burung",
-      "ilmiah": "",
-      "n": 7,
-      "dilindungi": false,
-      "iucn": ""
-     },
-     {
-      "nama": "Walet tenggara",
-      "ilmiah": "Collocalia sumbawae",
-      "n": 6,
-      "dilindungi": false,
-      "iucn": "LC"
-     },
-     {
-      "nama": "Cucak kutilang",
-      "ilmiah": "Pycnonotus aurigaster",
-      "n": 6,
-      "dilindungi": false,
+      "dilindungi": true,
       "iucn": "LC"
      }
     ],
@@ -1333,7 +1361,21 @@
      {
       "nama": "Nuri Pipi Merah",
       "ilmiah": "Geoffroyus geoffroyi",
+      "n": 7,
+      "dilindungi": true,
+      "iucn": "LC"
+     },
+     {
+      "nama": "Cekakak Tunggir Putih",
+      "ilmiah": "Caridonax fulgidus",
       "n": 3,
+      "dilindungi": true,
+      "iucn": "LC"
+     },
+     {
+      "nama": "Sikep Madu Asia",
+      "ilmiah": "Pernis ptilorhynchus",
+      "n": 2,
       "dilindungi": true,
       "iucn": "LC"
      },
@@ -1345,14 +1387,14 @@
       "iucn": "EN"
      },
      {
-      "nama": "Sikep Madu Asia",
-      "ilmiah": "Pernis ptilorhynchus",
+      "nama": "Gosong Kaki Merah",
+      "ilmiah": "Megapodius reinwardt",
       "n": 1,
       "dilindungi": true,
       "iucn": "LC"
      }
     ],
-    "dilindungi": 2,
+    "dilindungi": 4,
     "terancam": 1,
     "kunci": [
      {
@@ -1371,49 +1413,49 @@
     "belum_tercatat_status": []
    },
    "tumbuhan": {
-    "rekaman": 381,
-    "S": 52,
+    "rekaman": 564,
+    "S": 61,
     "teratas": [
      {
       "nama": "Malaka",
       "ilmiah": "Phyllanthus emblica",
-      "n": 56
+      "n": 78
      },
      {
       "nama": "Terisi",
       "ilmiah": "Albizia lebbekoides",
-      "n": 27
-     },
-     {
-      "nama": "Rufe",
-      "ilmiah": "Piliostigma malabaricum",
-      "n": 26
-     },
-     {
-      "nama": "Salam",
-      "ilmiah": "Syzygium polyanthum",
-      "n": 23
+      "n": 40
      },
      {
       "nama": "Kesambi",
       "ilmiah": "Schleichera oleosa",
-      "n": 17
+      "n": 34
+     },
+     {
+      "nama": "Rufe",
+      "ilmiah": "Piliostigma malabaricum",
+      "n": 32
+     },
+     {
+      "nama": "Salam",
+      "ilmiah": "Syzygium polyanthum",
+      "n": 25
      },
      {
       "nama": "Bidara",
       "ilmiah": "Ziziphus mauritiana",
-      "n": 15
+      "n": 24
      }
     ]
    },
    "ekosistem": [
     [
      "Savana",
-     15
+     19
     ],
     [
      "Hutan pamah",
-     7
+     8
     ],
     [
      "Padang rumput",
@@ -1431,7 +1473,7 @@
    "tutupan": [
     [
      "Savana/padang rumput",
-     19
+     23
     ],
     [
      "Hutan hujan",
@@ -1439,7 +1481,7 @@
     ],
     [
      "Hutan monsun",
-     2
+     3
     ],
     [
      "Semak",
@@ -1454,13 +1496,17 @@
     [
      "alur sungai",
      1
+    ],
+    [
+     "sumber/genangan air",
+     1
     ]
    ],
    "invasif": [
     "Akasia Daun Kecil"
    ],
-   "hhbk": 2,
-   "indikasi": 1,
+   "hhbk": 6,
+   "indikasi": 2,
    "masyarakat": {
     "kegiatan": 1,
     "jenis": [
@@ -1472,7 +1518,7 @@
    },
    "potensi": {
     "pengawetan": {
-     "skor": 2.67,
+     "skor": 3.0,
      "tingkat": 3,
      "indikator": [
       {
@@ -1489,8 +1535,8 @@
       },
       {
        "nama": "Jenis satwa dilindungi/terancam tercatat",
-       "nilai": 3,
-       "skor": 3,
+       "nilai": 5,
+       "skor": 4,
        "ket": "Permen LHK P.106/2018 atau IUCN CR/EN/VU, patroli SMART"
       }
      ]
@@ -1544,7 +1590,7 @@
      ]
     },
     "total": {
-     "skor": 2.78,
+     "skor": 2.89,
      "tingkat": 3
     }
    },
@@ -1552,8 +1598,8 @@
     "karhut"
    ],
    "arahan": [
-    "Siaga kebakaran sebelum puncak kemarau (Juli–September): patroli pencegahan dan pemadaman dini di savana, sekat bakar di jalur rawan, dan penguatan MPA desa penyangga.",
-    "Verifikasi perambahan yang tercatat di Laporan Kajian dengan patroli terarah (belum ada temuan SMART tahun ini) dan tegaskan batas di titik rawan.",
+    "Siaga kebakaran sebelum puncak kemarau (Juli–September), terutama di batas hutan pegunungan dan jalur pendakian: pemadaman dini, sekat bakar, dan penguatan MPA desa penyangga.",
+    "Tuntaskan garapan aktif lewat patroli gabungan, penegasan batas, dan penyelesaian konflik tenurial atau kemitraan konservasi.",
     "Sapu jerat terjadwal dan awasi jalur masuk pemburu (sasaran tercatat: Rusa Timor), termasuk patroli malam pada musim berburu.",
     "Pantau populasi satwa kunci (Rusa timor, Elang flores) dengan metode baku, misalnya transek atau titik hitung, sebagai dasar tren."
    ]
@@ -1575,35 +1621,35 @@
     ]
    ],
    "upaya": {
-    "hari_patroli": 9,
-    "km_jalur": 23.6,
+    "hari_patroli": 12,
+    "km_jalur": 31.7,
     "sel": 109,
-    "sel_terjamah": 26,
-    "cakupan_pct": 23.9,
-    "observasi": 323,
+    "sel_terjamah": 28,
+    "cakupan_pct": 25.7,
+    "observasi": 382,
     "observasi_tepi": 30,
-    "indikatif": true
+    "indikatif": false
    },
    "kategori": [
     [
      "Tumbuhan",
-     251
+     290
     ],
     [
      "Satwa Liar",
-     45
+     56
     ],
     [
      "Ground Check",
-     14
-    ],
-    [
-     "Fitur",
-     7
+     19
     ],
     [
      "Aktivitas Manusia",
-     6
+     9
+    ],
+    [
+     "Fitur",
+     8
     ]
    ],
    "bulanan": [
@@ -1649,6 +1695,16 @@
     ],
     [
      "2026-10",
+     59,
+     0
+    ],
+    [
+     "2026-11",
+     0,
+     0
+    ],
+    [
+     "2026-12",
      0,
      0
     ]
@@ -1663,8 +1719,8 @@
      "temuan": 1,
      "indikasi": 0,
      "sel": 1,
-     "laju": 1.11,
-     "rasio": 0.41,
+     "laju": 0.83,
+     "rasio": 0.22,
      "lingkup": {
       "nilai": 2,
       "pct": 26.7,
@@ -1697,19 +1753,19 @@
      "temuan": 4,
      "indikasi": 1,
      "sel": 3,
-     "laju": 4.44,
-     "rasio": 10.22,
+     "laju": 3.33,
+     "rasio": 9.67,
      "lingkup": {
       "nilai": 2,
-      "pct": 11.5,
-      "dasar": "temuan di 3 dari 26 sel grid 1 km yang dipatroli"
+      "pct": 10.7,
+      "dasar": "temuan di 3 dari 28 sel grid 1 km yang dipatroli"
      },
      "keparahan": {
       "nilai": 4,
       "alasan": [
        "menurunkan populasi satwa sasaran",
        "menyasar satwa kunci/dilindungi (Rusa Timor)",
-       "laju temuan 10,2× rata-rata TN"
+       "laju temuan 9,7× rata-rata TN"
       ]
      },
      "ketakpulihan": {
@@ -1759,17 +1815,24 @@
     "gangguan": 1.168
    },
    "satwa": {
-    "rekaman": 45,
-    "teridentifikasi": 43,
-    "S": 20,
-    "H": 2.78,
-    "E": 0.93,
+    "rekaman": 56,
+    "teridentifikasi": 54,
+    "S": 25,
+    "H": 2.94,
+    "E": 0.91,
     "teratas": [
      {
       "nama": "Nuri Pipi Merah",
       "ilmiah": "Geoffroyus geoffroyi",
-      "n": 6,
+      "n": 9,
       "dilindungi": true,
+      "iucn": "LC"
+     },
+     {
+      "nama": "Cikukua tanduk",
+      "ilmiah": "Philemon buceroides",
+      "n": 5,
+      "dilindungi": false,
       "iucn": "LC"
      },
      {
@@ -1778,13 +1841,6 @@
       "n": 5,
       "dilindungi": true,
       "iucn": "VU"
-     },
-     {
-      "nama": "Cikukua tanduk",
-      "ilmiah": "Philemon buceroides",
-      "n": 4,
-      "dilindungi": false,
-      "iucn": "LC"
      },
      {
       "nama": "Burung-madu sriganti",
@@ -1812,7 +1868,7 @@
      {
       "nama": "Nuri Pipi Merah",
       "ilmiah": "Geoffroyus geoffroyi",
-      "n": 6,
+      "n": 9,
       "dilindungi": true,
       "iucn": "LC"
      },
@@ -1826,13 +1882,41 @@
      {
       "nama": "Monyet Ekor Panjang",
       "ilmiah": "Macaca fascicularis",
-      "n": 1,
+      "n": 2,
       "dilindungi": false,
       "iucn": "EN"
+     },
+     {
+      "nama": "Elang Flores",
+      "ilmiah": "Nisaetus floris",
+      "n": 2,
+      "dilindungi": true,
+      "iucn": "EN"
+     },
+     {
+      "nama": "Cekakak Tunggir Putih",
+      "ilmiah": "Caridonax fulgidus",
+      "n": 1,
+      "dilindungi": true,
+      "iucn": "LC"
+     },
+     {
+      "nama": "Opior wallacea",
+      "ilmiah": "Heleia wallacei",
+      "n": 1,
+      "dilindungi": true,
+      "iucn": "LC"
+     },
+     {
+      "nama": "Sikep Madu Asia",
+      "ilmiah": "Pernis ptilorhynchus",
+      "n": 1,
+      "dilindungi": true,
+      "iucn": "LC"
      }
     ],
-    "dilindungi": 2,
-    "terancam": 2,
+    "dilindungi": 6,
+    "terancam": 3,
     "kunci": [
      {
       "nama": "Rusa timor",
@@ -1843,14 +1927,14 @@
      {
       "nama": "Elang flores",
       "ilmiah": "Nisaetus floris",
-      "rekaman": 0,
-      "sel": 0
+      "rekaman": 2,
+      "sel": 2
      }
     ],
     "belum_tercatat_status": []
    },
    "tumbuhan": {
-    "rekaman": 251,
+    "rekaman": 290,
     "S": 50,
     "teratas": [
      {
@@ -1861,34 +1945,34 @@
      {
       "nama": "Legaran",
       "ilmiah": "Alstonia spectabilis",
-      "n": 12
-     },
-     {
-      "nama": "Sarume ara",
-      "ilmiah": "Acronychia trifoliolata",
-      "n": 10
+      "n": 14
      },
      {
       "nama": "Kesambi",
       "ilmiah": "Schleichera oleosa",
-      "n": 10
+      "n": 14
+     },
+     {
+      "nama": "Sarume ara",
+      "ilmiah": "Acronychia trifoliolata",
+      "n": 13
      },
      {
       "nama": "Salam",
       "ilmiah": "Syzygium polyanthum",
-      "n": 9
+      "n": 11
      },
      {
-      "nama": "Angrek",
-      "ilmiah": "",
-      "n": 9
+      "nama": "Jambu anum",
+      "ilmiah": "Syzygium racemosum",
+      "n": 10
      }
     ]
    },
    "ekosistem": [
     [
      "Hutan pamah",
-     3
+     5
     ],
     [
      "Savana",
@@ -1906,7 +1990,7 @@
    "tutupan": [
     [
      "Hutan hujan",
-     4
+     7
     ],
     [
      "Savana/padang rumput",
@@ -1921,10 +2005,14 @@
     [
      "air terjun",
      1
+    ],
+    [
+     "alur sungai",
+     1
     ]
    ],
    "invasif": [],
-   "hhbk": 1,
+   "hhbk": 4,
    "indikasi": 0,
    "masyarakat": {
     "kegiatan": 0,
@@ -1932,8 +2020,8 @@
    },
    "potensi": {
     "pengawetan": {
-     "skor": 3.0,
-     "tingkat": 3,
+     "skor": 3.67,
+     "tingkat": 4,
      "indikator": [
       {
        "nama": "Indeks lokasi kehati (LQ)",
@@ -1943,14 +2031,14 @@
       },
       {
        "nama": "Satwa kunci dengan bukti keberadaan",
-       "nilai": "Rusa timor",
-       "skor": 3,
+       "nilai": "Rusa timor, Elang flores",
+       "skor": 4,
        "ket": "Laporan Kajian atau rekaman SMART"
       },
       {
        "nama": "Jenis satwa dilindungi/terancam tercatat",
-       "nilai": 3,
-       "skor": 3,
+       "nilai": 7,
+       "skor": 4,
        "ket": "Permen LHK P.106/2018 atau IUCN CR/EN/VU, patroli SMART"
       }
      ]
@@ -2004,8 +2092,8 @@
      ]
     },
     "total": {
-     "skor": 3.11,
-     "tingkat": 3
+     "skor": 3.33,
+     "tingkat": 4
     }
    },
    "ancaman_utama": [
@@ -2013,10 +2101,10 @@
     "buru"
    ],
    "arahan": [
-    "Perluas cakupan patroli: baru 24% sel grid resor terjamah dalam 9 hari patroli. Utamakan sel yang belum pernah dikunjungi agar penilaian tidak lagi indikatif.",
     "Siaga kebakaran sebelum puncak kemarau (Juli–September), terutama di batas hutan pegunungan dan jalur pendakian: pemadaman dini, sekat bakar, dan penguatan MPA desa penyangga.",
     "Sapu jerat terjadwal dan awasi jalur masuk pemburu (sasaran tercatat: Rusa Timor), termasuk patroli malam pada musim berburu.",
-    "Pantau populasi satwa kunci (Rusa timor) dengan metode baku, misalnya transek atau titik hitung, sebagai dasar tren."
+    "Pantau populasi satwa kunci (Rusa timor, Elang flores) dengan metode baku, misalnya transek atau titik hitung, sebagai dasar tren.",
+    "Kembangkan pemanfaatan lestari (wisata alam dan madu hutan) dengan pengaturan daya dukung dan keterlibatan desa penyangga."
    ]
   },
   {
@@ -2032,39 +2120,39 @@
     ]
    ],
    "upaya": {
-    "hari_patroli": 37,
-    "km_jalur": 53.3,
+    "hari_patroli": 41,
+    "km_jalur": 266.0,
     "sel": 108,
-    "sel_terjamah": 47,
-    "cakupan_pct": 43.5,
-    "observasi": 560,
-    "observasi_tepi": 5,
+    "sel_terjamah": 56,
+    "cakupan_pct": 51.9,
+    "observasi": 653,
+    "observasi_tepi": 24,
     "indikatif": false
    },
    "kategori": [
     [
      "Tumbuhan",
-     279
+     309
     ],
     [
      "Satwa Liar",
-     154
+     181
     ],
     [
      "Ground Check",
-     56
+     66
     ],
     [
      "Aktivitas Manusia",
-     46
-    ],
-    [
-     "Penyuluhan dan Pemberdayaan Masyarakat",
-     13
+     62
     ],
     [
      "Fitur",
-     12
+     19
+    ],
+    [
+     "Penyuluhan dan Pemberdayaan Masyarakat",
+     16
     ]
    ],
    "bulanan": [
@@ -2085,7 +2173,7 @@
     ],
     [
      "2026-05",
-     118,
+     120,
      2
     ],
     [
@@ -2095,23 +2183,33 @@
     ],
     [
      "2026-07",
-     45,
+     57,
      0
     ],
     [
      "2026-08",
-     16,
+     17,
      7
     ],
     [
      "2026-09",
-     110,
-     15
+     123,
+     22
     ],
     [
      "2026-10",
-     34,
-     3
+     50,
+     10
+    ],
+    [
+     "2026-11",
+     49,
+     0
+    ],
+    [
+     "2026-12",
+     0,
+     0
     ]
    ],
    "terbakar": {
@@ -2121,11 +2219,11 @@
    "ancaman": [
     {
      "id": "karhut",
-     "temuan": 19,
+     "temuan": 33,
      "indikasi": 0,
-     "sel": 10,
-     "laju": 5.14,
-     "rasio": 1.89,
+     "sel": 12,
+     "laju": 8.05,
+     "rasio": 2.1,
      "lingkup": {
       "nilai": 3,
       "pct": 42.9,
@@ -2136,7 +2234,8 @@
       "alasan": [
        "api di savana umumnya membakar rumput dan lapisan bawah",
        "43% luas resor terbakar musim ini",
-       "api masuk ekosistem hutan/pegunungan (Areal perladangan dan pohon dibatas areal hutan; Ekosistem Hutan Musim Daratan Rendah)"
+       "api masuk ekosistem hutan/pegunungan (Areal perladangan dan pohon dibatas areal hutan; Ekosistem Hutan Musim Daratan Rendah)",
+       "laju temuan 2,1× rata-rata TN"
       ]
      },
      "ketakpulihan": {
@@ -2150,22 +2249,22 @@
       "delineasi",
       "Kajian"
      ],
-     "aktif": 15,
-     "tindak_lanjut": 11,
-     "terakhir": "2026-10-03",
-     "rincian": "15 kejadian masih menyala saat ditemukan; vegetasi: hutan/pegunungan (4); 15 disebabkan manusia"
+     "aktif": 27,
+     "tindak_lanjut": 16,
+     "terakhir": "2026-10-08",
+     "rincian": "27 kejadian masih menyala saat ditemukan; vegetasi: hutan/pegunungan (6); 23 disebabkan manusia"
     },
     {
      "id": "rambah",
      "temuan": 19,
      "indikasi": 0,
      "sel": 6,
-     "laju": 5.14,
-     "rasio": 2.2,
+     "laju": 4.63,
+     "rasio": 2.19,
      "lingkup": {
       "nilai": 2,
-      "pct": 12.8,
-      "dasar": "temuan di 6 dari 47 sel grid 1 km yang dipatroli"
+      "pct": 10.7,
+      "dasar": "temuan di 6 dari 56 sel grid 1 km yang dipatroli"
      },
      "keparahan": {
       "nilai": 4,
@@ -2195,12 +2294,12 @@
      "temuan": 1,
      "indikasi": 0,
      "sel": 1,
-     "laju": 0.27,
-     "rasio": 0.62,
+     "laju": 0.24,
+     "rasio": 0.71,
      "lingkup": {
       "nilai": 2,
-      "pct": 2.1,
-      "dasar": "temuan di 1 dari 47 sel grid 1 km yang dipatroli; dinaikkan ke Sedang karena tercantum sebagai ancaman utama resor dalam Laporan Kajian (data gangguan 2021–2026)"
+      "pct": 1.8,
+      "dasar": "temuan di 1 dari 56 sel grid 1 km yang dipatroli; dinaikkan ke Sedang karena tercantum sebagai ancaman utama resor dalam Laporan Kajian (data gangguan 2021–2026)"
      },
      "keparahan": {
       "nilai": 2,
@@ -2228,12 +2327,12 @@
      "temuan": 1,
      "indikasi": 0,
      "sel": 1,
-     "laju": 0.27,
-     "rasio": 0.24,
+     "laju": 0.24,
+     "rasio": 0.18,
      "lingkup": {
       "nilai": 1,
-      "pct": 2.1,
-      "dasar": "temuan di 1 dari 47 sel grid 1 km yang dipatroli"
+      "pct": 1.8,
+      "dasar": "temuan di 1 dari 56 sel grid 1 km yang dipatroli"
      },
      "keparahan": {
       "nilai": 2,
@@ -2260,12 +2359,12 @@
      "temuan": 1,
      "indikasi": 0,
      "sel": 1,
-     "laju": 0.27,
-     "rasio": 0.33,
+     "laju": 0.24,
+     "rasio": 0.31,
      "lingkup": {
       "nilai": 1,
-      "pct": 2.1,
-      "dasar": "temuan di 1 dari 47 sel grid 1 km yang dipatroli"
+      "pct": 1.8,
+      "dasar": "temuan di 1 dari 56 sel grid 1 km yang dipatroli"
      },
      "keparahan": {
       "nilai": 2,
@@ -2292,12 +2391,12 @@
      "temuan": 1,
      "indikasi": 0,
      "sel": 1,
-     "laju": 0.27,
-     "rasio": 2.49,
+     "laju": 0.24,
+     "rasio": 2.83,
      "lingkup": {
       "nilai": 1,
-      "pct": 2.1,
-      "dasar": "temuan di 1 dari 47 sel grid 1 km yang dipatroli"
+      "pct": 1.8,
+      "dasar": "temuan di 1 dari 56 sel grid 1 km yang dipatroli"
      },
      "keparahan": {
       "nilai": 1,
@@ -2323,6 +2422,34 @@
    "status_ancaman": 2,
    "temuan_terbaru": [
     {
+     "tanggal": "2026-10-08",
+     "jenis": "karhut",
+     "tipe": "masih terbakar",
+     "aktif": true,
+     "n": 1
+    },
+    {
+     "tanggal": "2026-10-07",
+     "jenis": "karhut",
+     "tipe": "masih terbakar",
+     "aktif": true,
+     "n": 2
+    },
+    {
+     "tanggal": "2026-10-06",
+     "jenis": "karhut",
+     "tipe": "masih terbakar",
+     "aktif": true,
+     "n": 2
+    },
+    {
+     "tanggal": "2026-10-06",
+     "jenis": "karhut",
+     "tipe": "bekas kebakaran",
+     "aktif": false,
+     "n": 1
+    },
+    {
      "tanggal": "2026-10-03",
      "jenis": "karhut",
      "tipe": "masih terbakar",
@@ -2331,34 +2458,6 @@
     },
     {
      "tanggal": "2026-10-02",
-     "jenis": "karhut",
-     "tipe": "masih terbakar",
-     "aktif": true,
-     "n": 1
-    },
-    {
-     "tanggal": "2026-10-01",
-     "jenis": "karhut",
-     "tipe": "masih terbakar",
-     "aktif": true,
-     "n": 1
-    },
-    {
-     "tanggal": "2026-09-30",
-     "jenis": "karhut",
-     "tipe": "masih terbakar",
-     "aktif": true,
-     "n": 1
-    },
-    {
-     "tanggal": "2026-09-28",
-     "jenis": "karhut",
-     "tipe": "masih terbakar",
-     "aktif": true,
-     "n": 1
-    },
-    {
-     "tanggal": "2026-09-27",
      "jenis": "karhut",
      "tipe": "masih terbakar",
      "aktif": true,
@@ -2372,17 +2471,31 @@
     "gangguan": 0.63
    },
    "satwa": {
-    "rekaman": 154,
-    "teridentifikasi": 147,
+    "rekaman": 181,
+    "teridentifikasi": 174,
     "S": 46,
-    "H": 3.32,
-    "E": 0.87,
+    "H": 3.35,
+    "E": 0.88,
     "teratas": [
      {
       "nama": "Nuri Pipi Merah",
       "ilmiah": "Geoffroyus geoffroyi",
       "n": 22,
       "dilindungi": true,
+      "iucn": "LC"
+     },
+     {
+      "nama": "Kirik-kirik australia",
+      "ilmiah": "Merops ornatus",
+      "n": 17,
+      "dilindungi": false,
+      "iucn": "LC"
+     },
+     {
+      "nama": "Cucak kutilang",
+      "ilmiah": "Pycnonotus aurigaster",
+      "n": 15,
+      "dilindungi": false,
       "iucn": "LC"
      },
      {
@@ -2393,30 +2506,16 @@
       "iucn": "LC"
      },
      {
-      "nama": "Kirik-kirik australia",
-      "ilmiah": "Merops ornatus",
-      "n": 13,
-      "dilindungi": false,
-      "iucn": "LC"
-     },
-     {
-      "nama": "Cucak kutilang",
-      "ilmiah": "Pycnonotus aurigaster",
-      "n": 11,
-      "dilindungi": false,
-      "iucn": "LC"
-     },
-     {
       "nama": "Burung-madu sriganti",
       "ilmiah": "Cinnyris jugularis",
-      "n": 6,
+      "n": 8,
       "dilindungi": false,
       "iucn": "LC"
      },
      {
       "nama": "Walet tenggara",
       "ilmiah": "Collocalia sumbawae",
-      "n": 6,
+      "n": 8,
       "dilindungi": false,
       "iucn": "LC"
      }
@@ -2437,22 +2536,29 @@
       "iucn": "VU"
      },
      {
-      "nama": "Monyet Ekor Panjang",
-      "ilmiah": "Macaca fascicularis",
-      "n": 3,
-      "dilindungi": false,
-      "iucn": "EN"
-     },
-     {
       "nama": "Cekakak Tunggir Putih",
       "ilmiah": "Caridonax fulgidus",
-      "n": 2,
+      "n": 4,
       "dilindungi": true,
       "iucn": "LC"
      },
      {
       "nama": "Opior wallacea",
       "ilmiah": "Heleia wallacei",
+      "n": 4,
+      "dilindungi": true,
+      "iucn": "LC"
+     },
+     {
+      "nama": "Monyet Ekor Panjang",
+      "ilmiah": "Macaca fascicularis",
+      "n": 4,
+      "dilindungi": false,
+      "iucn": "EN"
+     },
+     {
+      "nama": "Elang Bondol",
+      "ilmiah": "Haliastur indus",
       "n": 2,
       "dilindungi": true,
       "iucn": "LC"
@@ -2460,20 +2566,6 @@
      {
       "nama": "Elang-alap nusatenggara",
       "ilmiah": "Accipiter sylvestris",
-      "n": 1,
-      "dilindungi": true,
-      "iucn": "LC"
-     },
-     {
-      "nama": "Alap-alap Sapi",
-      "ilmiah": "Falco moluccensis",
-      "n": 1,
-      "dilindungi": true,
-      "iucn": "LC"
-     },
-     {
-      "nama": "Elang Bondol",
-      "ilmiah": "Haliastur indus",
       "n": 1,
       "dilindungi": true,
       "iucn": "LC"
@@ -2493,7 +2585,7 @@
       "iucn": "LC"
      }
     ],
-    "dilindungi": 9,
+    "dilindungi": 8,
     "terancam": 3,
     "kunci": [
      {
@@ -2512,33 +2604,33 @@
     "belum_tercatat_status": []
    },
    "tumbuhan": {
-    "rekaman": 279,
-    "S": 44,
+    "rekaman": 309,
+    "S": 48,
     "teratas": [
      {
       "nama": "Kesambi",
       "ilmiah": "Schleichera oleosa",
-      "n": 28
+      "n": 32
      },
      {
       "nama": "Malaka",
       "ilmiah": "Phyllanthus emblica",
-      "n": 23
+      "n": 24
      },
      {
       "nama": "Sonokeling",
       "ilmiah": "Dalbergia latifolia",
-      "n": 18
+      "n": 20
      },
      {
       "nama": "Duwet",
       "ilmiah": "Syzygium cumini",
-      "n": 18
+      "n": 20
      },
      {
       "nama": "Weru",
       "ilmiah": "Albizia procera",
-      "n": 16
+      "n": 17
      },
      {
       "nama": "Legaran",
@@ -2553,12 +2645,12 @@
      16
     ],
     [
-     "Savana",
-     6
+     "Ladang",
+     9
     ],
     [
-     "Ladang",
-     5
+     "Savana",
+     8
     ],
     [
      "Hutan pegunungan bawah",
@@ -2571,40 +2663,40 @@
    ],
    "tutupan": [
     [
+     "Savana/padang rumput",
+     8
+    ],
+    [
      "Semak",
      8
     ],
     [
-     "Savana/padang rumput",
-     7
-    ],
-    [
-     "Hutan monsun",
+     "Ladang",
      6
     ],
     [
-     "Tanaman campuran",
-     2
+     "Hutan monsun",
+     5
     ],
     [
-     "Ladang",
+     "Tanaman campuran",
      2
     ]
    ],
    "fitur_alami": [],
    "invasif": [],
    "hhbk": 2,
-   "indikasi": 2,
+   "indikasi": 4,
    "masyarakat": {
-    "kegiatan": 13,
+    "kegiatan": 18,
     "jenis": [
      [
       "Anjangsana",
-      8
+      11
      ],
      [
       "Sosialisasi",
-      5
+      7
      ]
     ]
    },
@@ -2627,7 +2719,7 @@
       },
       {
        "nama": "Jenis satwa dilindungi/terancam tercatat",
-       "nilai": 10,
+       "nilai": 9,
        "skor": 4,
        "ket": "Permen LHK P.106/2018 atau IUCN CR/EN/VU, patroli SMART"
       }
@@ -2714,26 +2806,26 @@
    ],
    "upaya": {
     "hari_patroli": 15,
-    "km_jalur": 27.4,
+    "km_jalur": 92.2,
     "sel": 93,
-    "sel_terjamah": 23,
-    "cakupan_pct": 24.7,
-    "observasi": 287,
-    "observasi_tepi": 5,
+    "sel_terjamah": 34,
+    "cakupan_pct": 36.6,
+    "observasi": 295,
+    "observasi_tepi": 6,
     "indikatif": false
    },
    "kategori": [
     [
      "Tumbuhan",
-     140
+     141
     ],
     [
      "Satwa Liar",
-     102
+     105
     ],
     [
      "Ground Check",
-     35
+     38
     ],
     [
      "Aktivitas Manusia",
@@ -2741,7 +2833,7 @@
     ],
     [
      "Fitur",
-     2
+     3
     ],
     [
      "Penyuluhan dan Pemberdayaan Masyarakat",
@@ -2761,12 +2853,12 @@
     ],
     [
      "2026-04",
-     115,
+     116,
      1
     ],
     [
      "2026-05",
-     75,
+     76,
      0
     ],
     [
@@ -2776,7 +2868,7 @@
     ],
     [
      "2026-07",
-     29,
+     35,
      1
     ],
     [
@@ -2791,6 +2883,16 @@
     ],
     [
      "2026-10",
+     0,
+     0
+    ],
+    [
+     "2026-11",
+     0,
+     0
+    ],
+    [
+     "2026-12",
      0,
      0
     ]
@@ -2839,11 +2941,11 @@
      "indikasi": 0,
      "sel": 1,
      "laju": 0.67,
-     "rasio": 0.29,
+     "rasio": 0.32,
      "lingkup": {
       "nilai": 2,
-      "pct": 4.3,
-      "dasar": "temuan di 1 dari 23 sel grid 1 km yang dipatroli; dinaikkan ke Sedang karena tercantum sebagai ancaman utama resor dalam Laporan Kajian (data gangguan 2021–2026)"
+      "pct": 2.9,
+      "dasar": "temuan di 1 dari 34 sel grid 1 km yang dipatroli; dinaikkan ke Sedang karena tercantum sebagai ancaman utama resor dalam Laporan Kajian (data gangguan 2021–2026)"
      },
      "keparahan": {
       "nilai": 3,
@@ -2872,11 +2974,11 @@
      "indikasi": 0,
      "sel": 1,
      "laju": 0.67,
-     "rasio": 1.53,
+     "rasio": 1.93,
      "lingkup": {
       "nilai": 2,
-      "pct": 4.3,
-      "dasar": "temuan di 1 dari 23 sel grid 1 km yang dipatroli; dinaikkan ke Sedang karena tercantum sebagai ancaman utama resor dalam Laporan Kajian (data gangguan 2021–2026)"
+      "pct": 2.9,
+      "dasar": "temuan di 1 dari 34 sel grid 1 km yang dipatroli; dinaikkan ke Sedang karena tercantum sebagai ancaman utama resor dalam Laporan Kajian (data gangguan 2021–2026)"
      },
      "keparahan": {
       "nilai": 2,
@@ -2905,11 +3007,11 @@
      "indikasi": 0,
      "sel": 1,
      "laju": 0.67,
-     "rasio": 0.58,
+     "rasio": 0.5,
      "lingkup": {
       "nilai": 1,
-      "pct": 4.3,
-      "dasar": "temuan di 1 dari 23 sel grid 1 km yang dipatroli"
+      "pct": 2.9,
+      "dasar": "temuan di 1 dari 34 sel grid 1 km yang dipatroli"
      },
      "keparahan": {
       "nilai": 2,
@@ -2937,11 +3039,11 @@
      "indikasi": 0,
      "sel": 1,
      "laju": 0.67,
-     "rasio": 0.82,
+     "rasio": 0.86,
      "lingkup": {
       "nilai": 1,
-      "pct": 4.3,
-      "dasar": "temuan di 1 dari 23 sel grid 1 km yang dipatroli"
+      "pct": 2.9,
+      "dasar": "temuan di 1 dari 34 sel grid 1 km yang dipatroli"
      },
      "keparahan": {
       "nilai": 2,
@@ -3002,10 +3104,10 @@
     "gangguan": 1.131
    },
    "satwa": {
-    "rekaman": 102,
-    "teridentifikasi": 99,
+    "rekaman": 105,
+    "teridentifikasi": 102,
     "S": 40,
-    "H": 3.32,
+    "H": 3.31,
     "E": 0.9,
     "teratas": [
      {
@@ -3037,15 +3139,15 @@
       "iucn": "LC"
      },
      {
-      "nama": "Isap-madu australia",
-      "ilmiah": "Lichmera indistincta",
+      "nama": "Ayam Hutan Hijau",
+      "ilmiah": "Gallus varius",
       "n": 6,
       "dilindungi": false,
       "iucn": "LC"
      },
      {
-      "nama": "Cikukua tanduk",
-      "ilmiah": "Philemon buceroides",
+      "nama": "Isap-madu australia",
+      "ilmiah": "Lichmera indistincta",
       "n": 6,
       "dilindungi": false,
       "iucn": "LC"
@@ -3062,7 +3164,7 @@
      {
       "nama": "Opior wallacea",
       "ilmiah": "Heleia wallacei",
-      "n": 3,
+      "n": 5,
       "dilindungi": true,
       "iucn": "LC"
      },
@@ -3135,7 +3237,7 @@
     "belum_tercatat_status": []
    },
    "tumbuhan": {
-    "rekaman": 140,
+    "rekaman": 141,
     "S": 33,
     "teratas": [
      {
@@ -3177,7 +3279,7 @@
     ],
     [
      "Savana",
-     4
+     5
     ],
     [
      "Padang rumput",
@@ -3191,7 +3293,7 @@
    "tutupan": [
     [
      "Savana/padang rumput",
-     8
+     10
     ],
     [
      "Hutan monsun",
@@ -3330,39 +3432,39 @@
     ]
    ],
    "upaya": {
-    "hari_patroli": 38,
-    "km_jalur": 49.3,
+    "hari_patroli": 46,
+    "km_jalur": 259.3,
     "sel": 104,
-    "sel_terjamah": 37,
-    "cakupan_pct": 35.6,
-    "observasi": 558,
-    "observasi_tepi": 3,
+    "sel_terjamah": 47,
+    "cakupan_pct": 45.2,
+    "observasi": 696,
+    "observasi_tepi": 31,
     "indikatif": false
    },
    "kategori": [
     [
      "Tumbuhan",
-     238
+     277
     ],
     [
      "Satwa Liar",
-     159
+     196
     ],
     [
      "Ground Check",
-     62
+     77
     ],
     [
      "Aktivitas Manusia",
-     49
+     76
     ],
     [
      "Fitur",
-     36
+     53
     ],
     [
      "Penyuluhan dan Pemberdayaan Masyarakat",
-     13
+     16
     ],
     [
      "Spesies invasif",
@@ -3392,12 +3494,12 @@
     ],
     [
      "2026-06",
-     142,
+     154,
      5
     ],
     [
      "2026-07",
-     156,
+     166,
      6
     ],
     [
@@ -3407,12 +3509,22 @@
     ],
     [
      "2026-09",
-     40,
-     10
+     60,
+     16
     ],
     [
      "2026-10",
-     5,
+     14,
+     0
+    ],
+    [
+     "2026-11",
+     87,
+     9
+    ],
+    [
+     "2026-12",
+     0,
      0
     ]
    ],
@@ -3423,22 +3535,22 @@
    "ancaman": [
     {
      "id": "rambah",
-     "temuan": 23,
+     "temuan": 28,
      "indikasi": 0,
      "sel": 7,
-     "laju": 6.05,
-     "rasio": 2.59,
+     "laju": 6.09,
+     "rasio": 2.88,
      "lingkup": {
       "nilai": 2,
-      "pct": 18.9,
-      "dasar": "temuan di 7 dari 37 sel grid 1 km yang dipatroli"
+      "pct": 14.9,
+      "dasar": "temuan di 7 dari 47 sel grid 1 km yang dipatroli"
      },
      "keparahan": {
       "nilai": 4,
       "alasan": [
        "tutupan asli hilang seluruhnya di areal garapan",
-       "132,9 ha garapan aktif berstatus pelanggaran",
-       "laju temuan 2,6× rata-rata TN"
+       "148,4 ha garapan aktif berstatus pelanggaran",
+       "laju temuan 2,9× rata-rata TN"
       ]
      },
      "ketakpulihan": {
@@ -3451,22 +3563,22 @@
       "SMART",
       "Kajian"
      ],
-     "aktif": 16,
-     "tindak_lanjut": 23,
-     "terakhir": "2026-08-05",
-     "rincian": "132,9 ha garapan aktif; modus: membuka sendiri, lainnya"
+     "aktif": 21,
+     "tindak_lanjut": 28,
+     "terakhir": "2026-11-17",
+     "rincian": "148,4 ha garapan aktif; modus: membuka sendiri, lainnya"
     },
     {
      "id": "buru",
      "temuan": 1,
      "indikasi": 0,
      "sel": 1,
-     "laju": 0.26,
-     "rasio": 0.61,
+     "laju": 0.22,
+     "rasio": 0.63,
      "lingkup": {
       "nilai": 2,
-      "pct": 2.7,
-      "dasar": "temuan di 1 dari 37 sel grid 1 km yang dipatroli; dinaikkan ke Sedang karena tercantum sebagai ancaman utama resor dalam Laporan Kajian (data gangguan 2021–2026)"
+      "pct": 2.1,
+      "dasar": "temuan di 1 dari 47 sel grid 1 km yang dipatroli; dinaikkan ke Sedang karena tercantum sebagai ancaman utama resor dalam Laporan Kajian (data gangguan 2021–2026)"
      },
      "keparahan": {
       "nilai": 2,
@@ -3487,25 +3599,25 @@
      "aktif": 1,
      "tindak_lanjut": 1,
      "terakhir": "2026-06-30",
-     "rincian": "temuan: bekas pengolahan"
+     "rincian": ""
     },
     {
      "id": "kayu",
-     "temuan": 18,
+     "temuan": 28,
      "indikasi": 0,
-     "sel": 5,
-     "laju": 4.74,
-     "rasio": 4.15,
+     "sel": 7,
+     "laju": 6.09,
+     "rasio": 4.56,
      "lingkup": {
       "nilai": 2,
-      "pct": 13.5,
-      "dasar": "temuan di 5 dari 37 sel grid 1 km yang dipatroli"
+      "pct": 14.9,
+      "dasar": "temuan di 7 dari 47 sel grid 1 km yang dipatroli"
      },
      "keparahan": {
       "nilai": 3,
       "alasan": [
        "penebangan pohon secara selektif",
-       "laju temuan 4,2× rata-rata TN"
+       "laju temuan 4,6× rata-rata TN"
       ]
      },
      "ketakpulihan": {
@@ -3517,18 +3629,18 @@
      "sumber": [
       "SMART"
      ],
-     "aktif": 17,
-     "tindak_lanjut": 18,
-     "terakhir": "2026-09-22",
-     "rincian": "temuan: tunggul/tunggak, pembalak, kayu olahan; jenis: Rajumas, Belum Ada di List, Beringin"
+     "aktif": 19,
+     "tindak_lanjut": 27,
+     "terakhir": "2026-11-18",
+     "rincian": "temuan: pembalak, tunggultunggak, serpihansisapotongankayu; jenis: Rajumas, Belum Ada di List, Beringin"
     },
     {
      "id": "karhut",
      "temuan": 1,
      "indikasi": 0,
      "sel": 1,
-     "laju": 0.26,
-     "rasio": 0.1,
+     "laju": 0.22,
+     "rasio": 0.06,
      "lingkup": {
       "nilai": 1,
       "pct": 3.3,
@@ -3560,12 +3672,12 @@
      "temuan": 2,
      "indikasi": 0,
      "sel": 2,
-     "laju": 0.53,
-     "rasio": 0.65,
+     "laju": 0.43,
+     "rasio": 0.56,
      "lingkup": {
       "nilai": 1,
-      "pct": 5.4,
-      "dasar": "temuan di 2 dari 37 sel grid 1 km yang dipatroli"
+      "pct": 4.3,
+      "dasar": "temuan di 2 dari 47 sel grid 1 km yang dipatroli"
      },
      "keparahan": {
       "nilai": 2,
@@ -3592,12 +3704,12 @@
      "temuan": 1,
      "indikasi": 0,
      "sel": 1,
-     "laju": 0.26,
-     "rasio": 0.81,
+     "laju": 0.22,
+     "rasio": 0.63,
      "lingkup": {
       "nilai": 1,
-      "pct": 2.7,
-      "dasar": "temuan di 1 dari 37 sel grid 1 km yang dipatroli"
+      "pct": 2.1,
+      "dasar": "temuan di 1 dari 47 sel grid 1 km yang dipatroli"
      },
      "keparahan": {
       "nilai": 2,
@@ -3624,12 +3736,12 @@
      "temuan": 1,
      "indikasi": 0,
      "sel": 1,
-     "laju": 0.26,
-     "rasio": 2.42,
+     "laju": 0.22,
+     "rasio": 2.52,
      "lingkup": {
       "nilai": 1,
-      "pct": 2.7,
-      "dasar": "temuan di 1 dari 37 sel grid 1 km yang dipatroli"
+      "pct": 2.1,
+      "dasar": "temuan di 1 dari 47 sel grid 1 km yang dipatroli"
      },
      "keparahan": {
       "nilai": 1,
@@ -3655,46 +3767,46 @@
    "status_ancaman": 2,
    "temuan_terbaru": [
     {
-     "tanggal": "2026-09-25",
-     "jenis": "karhut",
-     "tipe": "masih terbakar",
+     "tanggal": "2026-11-18",
+     "jenis": "kayu",
+     "tipe": "serpihansisapotongankayu",
+     "aktif": false,
+     "n": 1
+    },
+    {
+     "tanggal": "2026-11-17",
+     "jenis": "rambah",
+     "tipe": "lahanterbuka",
      "aktif": true,
      "n": 1
     },
     {
-     "tanggal": "2026-09-22",
-     "jenis": "kayu",
-     "tipe": "tunggul/tunggak",
-     "aktif": true,
-     "n": 5
-    },
-    {
-     "tanggal": "2026-09-22",
-     "jenis": "kayu",
-     "tipe": "kayu olahan",
-     "aktif": true,
-     "n": 4
-    },
-    {
-     "tanggal": "2026-08-05",
+     "tanggal": "2026-11-16",
      "jenis": "rambah",
      "tipe": "ladang",
+     "aktif": true,
+     "n": 2
+    },
+    {
+     "tanggal": "2026-11-16",
+     "jenis": "kayu",
+     "tipe": "tunggultunggak",
      "aktif": false,
-     "n": 3
+     "n": 1
     },
     {
-     "tanggal": "2026-08-05",
-     "jenis": "rambah",
-     "tipe": "lahan terbuka",
+     "tanggal": "2026-11-09",
+     "jenis": "kayu",
+     "tipe": "pembalak",
      "aktif": true,
-     "n": 3
+     "n": 1
     },
     {
-     "tanggal": "2026-08-04",
+     "tanggal": "2026-11-06",
      "jenis": "rambah",
-     "tipe": "lahan terbuka",
+     "tipe": "ladang",
      "aktif": true,
-     "n": 3
+     "n": 2
     }
    ],
    "lq": {
@@ -3704,60 +3816,74 @@
     "gangguan": 0.831
    },
    "satwa": {
-    "rekaman": 159,
-    "teridentifikasi": 156,
-    "S": 44,
-    "H": 3.3,
+    "rekaman": 196,
+    "teridentifikasi": 191,
+    "S": 45,
+    "H": 3.33,
     "E": 0.87,
     "teratas": [
      {
       "nama": "Nuri Pipi Merah",
       "ilmiah": "Geoffroyus geoffroyi",
-      "n": 24,
+      "n": 25,
       "dilindungi": true,
       "iucn": "LC"
      },
      {
       "nama": "Walet tenggara",
       "ilmiah": "Collocalia sumbawae",
-      "n": 16,
+      "n": 17,
       "dilindungi": false,
       "iucn": "LC"
      },
      {
       "nama": "Kirik-kirik australia",
       "ilmiah": "Merops ornatus",
-      "n": 10,
+      "n": 16,
       "dilindungi": false,
       "iucn": "LC"
      },
      {
       "nama": "Cucak kutilang",
       "ilmiah": "Pycnonotus aurigaster",
+      "n": 11,
+      "dilindungi": false,
+      "iucn": "LC"
+     },
+     {
+      "nama": "Srigunting wallacea",
+      "ilmiah": "Dicrurus densus",
       "n": 9,
       "dilindungi": false,
       "iucn": "LC"
      },
      {
-      "nama": "Cikukua tanduk",
-      "ilmiah": "Philemon buceroides",
-      "n": 8,
+      "nama": "Monyet Ekor Panjang",
+      "ilmiah": "Macaca fascicularis",
+      "n": 9,
       "dilindungi": false,
-      "iucn": "LC"
-     },
-     {
-      "nama": "Burung-madu sriganti",
-      "ilmiah": "Cinnyris jugularis",
-      "n": 6,
-      "dilindungi": false,
-      "iucn": "LC"
+      "iucn": "EN"
      }
     ],
     "penting": [
      {
       "nama": "Nuri Pipi Merah",
       "ilmiah": "Geoffroyus geoffroyi",
-      "n": 24,
+      "n": 25,
+      "dilindungi": true,
+      "iucn": "LC"
+     },
+     {
+      "nama": "Monyet Ekor Panjang",
+      "ilmiah": "Macaca fascicularis",
+      "n": 9,
+      "dilindungi": false,
+      "iucn": "EN"
+     },
+     {
+      "nama": "Opior wallacea",
+      "ilmiah": "Heleia wallacei",
+      "n": 6,
       "dilindungi": true,
       "iucn": "LC"
      },
@@ -3769,20 +3895,6 @@
       "iucn": "LC"
      },
      {
-      "nama": "Opior wallacea",
-      "ilmiah": "Heleia wallacei",
-      "n": 5,
-      "dilindungi": true,
-      "iucn": "LC"
-     },
-     {
-      "nama": "Monyet Ekor Panjang",
-      "ilmiah": "Macaca fascicularis",
-      "n": 5,
-      "dilindungi": false,
-      "iucn": "EN"
-     },
-     {
       "nama": "Rusa Timor",
       "ilmiah": "Rusa timorensis",
       "n": 3,
@@ -3790,18 +3902,18 @@
       "iucn": "VU"
      },
      {
-      "nama": "Alap-alap Sapi",
-      "ilmiah": "Falco moluccensis",
-      "n": 2,
+      "nama": "Elang Bondol",
+      "ilmiah": "Haliastur indus",
+      "n": 1,
       "dilindungi": true,
       "iucn": "LC"
      },
      {
-      "nama": "Alap-alap Australia",
-      "ilmiah": "Falco longipennis",
+      "nama": "Elang Flores",
+      "ilmiah": "Nisaetus floris",
       "n": 1,
       "dilindungi": true,
-      "iucn": "LC"
+      "iucn": "EN"
      },
      {
       "nama": "Sikep Madu Asia",
@@ -3819,7 +3931,7 @@
      }
     ],
     "dilindungi": 8,
-    "terancam": 2,
+    "terancam": 3,
     "kunci": [
      {
       "nama": "Rusa timor",
@@ -3830,45 +3942,45 @@
      {
       "nama": "Elang flores",
       "ilmiah": "Nisaetus floris",
-      "rekaman": 0,
-      "sel": 0
+      "rekaman": 1,
+      "sel": 1
      }
     ],
     "belum_tercatat_status": []
    },
    "tumbuhan": {
-    "rekaman": 238,
-    "S": 42,
+    "rekaman": 277,
+    "S": 40,
     "teratas": [
+     {
+      "nama": "Mahang",
+      "ilmiah": "Macaranga tanarius",
+      "n": 22
+     },
      {
       "nama": "Kesambi",
       "ilmiah": "Schleichera oleosa",
       "n": 20
      },
      {
-      "nama": "Mahang",
-      "ilmiah": "Macaranga tanarius",
-      "n": 19
-     },
-     {
       "nama": "Malaka",
       "ilmiah": "Phyllanthus emblica",
-      "n": 15
+      "n": 16
      },
      {
       "nama": "Awar-awar",
       "ilmiah": "Ficus septica",
-      "n": 14
-     },
-     {
-      "nama": "Kerinyuh",
-      "ilmiah": "Chromolaena odorata",
-      "n": 11
+      "n": 15
      },
      {
       "nama": "Pulai",
       "ilmiah": "Alstonia scholaris",
-      "n": 10
+      "n": 12
+     },
+     {
+      "nama": "Kerinyuh",
+      "ilmiah": "Chromolaena odorata",
+      "n": 12
      }
     ]
    },
@@ -3878,16 +3990,16 @@
      15
     ],
     [
-     "Savana",
-     8
+     "Ladang",
+     10
     ],
     [
-     "Ladang",
-     4
+     "Savana",
+     9
     ],
     [
      "Hutan pegunungan bawah",
-     3
+     4
     ],
     [
      "Padang rumput",
@@ -3896,12 +4008,12 @@
    ],
    "tutupan": [
     [
-     "Savana/padang rumput",
-     8
+     "Ladang",
+     11
     ],
     [
-     "Ladang",
-     6
+     "Savana/padang rumput",
+     9
     ],
     [
      "Hutan monsun",
@@ -3929,18 +4041,18 @@
    "invasif": [
     "Tumbuhan invasif lainnya"
    ],
-   "hhbk": 1,
-   "indikasi": 2,
+   "hhbk": 3,
+   "indikasi": 12,
    "masyarakat": {
-    "kegiatan": 16,
+    "kegiatan": 27,
     "jenis": [
      [
       "Anjangsana",
-      12
+      18
      ],
      [
       "Sosialisasi",
-      4
+      9
      ]
     ]
    },
@@ -4028,7 +4140,7 @@
     "kayu"
    ],
    "arahan": [
-    "Tuntaskan garapan aktif (132,9 ha) lewat patroli gabungan, penegasan batas, dan penyelesaian konflik tenurial atau kemitraan konservasi.",
+    "Tuntaskan garapan aktif (148,4 ha) lewat patroli gabungan, penegasan batas, dan penyelesaian konflik tenurial atau kemitraan konservasi.",
     "Sapu jerat terjadwal dan awasi jalur masuk pemburu, termasuk patroli malam pada musim berburu.",
     "Amankan jalur angkut kayu dan pohon bernilai tinggi bersama desa penyangga; tindak lanjuti setiap temuan pembalakan.",
     "Pantau populasi satwa kunci (Rusa timor, Elang flores) dengan metode baku, misalnya transek atau titik hitung, sebagai dasar tren."
@@ -4119,6 +4231,16 @@
      "2026-10",
      0,
      0
+    ],
+    [
+     "2026-11",
+     0,
+     0
+    ],
+    [
+     "2026-12",
+     0,
+     0
     ]
    ],
    "terbakar": {
@@ -4196,7 +4318,7 @@
      "indikasi": 1,
      "sel": 1,
      "laju": 2.5,
-     "rasio": 15.33,
+     "rasio": 14.5,
      "lingkup": {
       "nilai": 2,
       "pct": null,
@@ -4346,8 +4468,13 @@
    "hhbk": 0,
    "indikasi": 0,
    "masyarakat": {
-    "kegiatan": 0,
-    "jenis": []
+    "kegiatan": 5,
+    "jenis": [
+     [
+      "Sosialisasi",
+      5
+     ]
+    ]
    },
    "potensi": {
     "pengawetan": {
