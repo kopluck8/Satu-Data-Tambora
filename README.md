@@ -203,6 +203,8 @@ Pengingat berlaku umum untuk semua pegawai, tidak per akun. Browser membaca DE-B
 
 Situs ini, termasuk halaman `resor/`, `kehati/`, `penyuluhan/`, `tenurial/`, `perlindungan/`, `kepegawaian/`, dan `unduh/`, baru tampil setelah pegawai masuk dengan akun di lembar **Akun** Apps Script Tanya Data (lihat [`apps-script/README.md`](apps-script/README.md)). Sekali masuk berlaku untuk seluruh situs dan panel Tanya Data selama 6 jam (`LAMA_SESI_JAM`). Tombol berinisial nama di kanan atas berisi menu **Keluar**. Gerbangnya ada di [`assets/gerbang.js`](assets/gerbang.js) dan hanya aktif bila `TANYA_DATA` di `data/sumber.js` terisi.
 
+Latar halaman masuk adalah `assets/foto/puncak-doroncanga.jpg` (Foto: Dwi Oblo). Untuk menggantinya, ubah nama file dan teks kredit di `assets/gerbang.js` (cari `sdt-gerbang` dan `sdt-kredit`).
+
 > Gerbang ini menutup tampilan, bukan file. Selama repo dan GitHub Pages publik, file data (misalnya `data/resor/*.json`, `data/tenurial/*.geojson`) dan aplikasi lain di `kopluck8.github.io` tetap bisa dibuka langsung oleh siapa pun yang tahu alamatnya, dan isi repo terlihat di GitHub. Data yang benar-benar rahasia jangan disimpan di repo publik; sajikan lewat Apps Script yang memeriksa login. Halaman diberi `noindex` dan `robots.txt` agar tidak muncul di mesin pencari.
 
 ## Tanya Data (chatbot)
