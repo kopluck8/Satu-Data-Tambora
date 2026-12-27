@@ -36,9 +36,9 @@
     'html.sdt-terkunci, html.sdt-terkunci body { overflow: hidden !important; }',
     'html.sdt-terkunci body > *:not(.sdt-gerbang) { visibility: hidden !important; }',
     '.sdt-gerbang { position: fixed; inset: 0; z-index: 2147483000; display: grid; place-items: center; padding: 24px 16px; overflow-y: auto;',
-    '  background: #04060b url("' + DASAR + 'assets/foto/panorama.webp") center / cover no-repeat; color: #f4f6fb;',
+    '  background: #04060b url("' + DASAR + 'assets/foto/puncak-doroncanga.jpg") 55% 50% / cover no-repeat; color: #f4f6fb;',
     '  font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; -webkit-font-smoothing: antialiased; }',
-    '.sdt-gerbang::before { content: ""; position: fixed; inset: 0; background: radial-gradient(120% 90% at 50% 35%, rgba(4,6,11,.35), rgba(4,6,11,.9)); }',
+    '.sdt-gerbang::before { content: ""; position: fixed; inset: 0; background: radial-gradient(120% 90% at 50% 40%, rgba(4,6,11,.22), rgba(4,6,11,.82)); }',
     '.sdt-kartu { position: relative; display: flex; flex-direction: column; gap: 14px; width: min(420px, 100%); padding: 32px 28px 24px; box-sizing: border-box;',
     '  border-radius: 24px; border: 1px solid rgba(255,255,255,.16); background: rgba(12,16,26,.68); backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px);',
     '  box-shadow: 0 30px 80px rgba(0,0,0,.55); }',
@@ -60,6 +60,7 @@
     '.sdt-masuk:focus-visible { outline: 3px solid #9db8ff; outline-offset: 3px; }',
     '.sdt-masuk:disabled { opacity: .65; cursor: progress; }',
     '.sdt-kecil { margin: 2px 0 0; font-size: 12.5px; line-height: 1.5; color: rgba(244,246,251,.56); text-align: center; }',
+    '.sdt-kredit { position: fixed; right: 16px; bottom: 12px; margin: 0; font-size: 11.5px; font-weight: 600; color: rgba(244,246,251,.6); text-shadow: 0 1px 2px rgba(0,0,0,.6); }',
     '@media (max-width: 480px) { .sdt-gerbang { align-items: start; padding-top: max(40px, env(safe-area-inset-top)); } .sdt-kartu { padding: 26px 20px 20px; } }',
     /* tombol akun di kanan atas hub */
     '.sdt-akun { position: relative; }',
@@ -115,7 +116,8 @@
         '<p class="sdt-galat" id="sdtGalat" role="alert" hidden></p>' +
         '<button type="submit" class="sdt-masuk" id="sdtMasuk">Masuk</button>' +
         '<p class="sdt-kecil">Belum punya akun atau lupa password? Hubungi admin Satu Data Tambora.</p>' +
-      '</form>';
+      '</form>' +
+      '<p class="sdt-kredit">Foto: Dwi Oblo</p>';
     document.body.appendChild(gerbang);
     // Tombol hub (panah, /, Enter) tidak boleh bekerja di balik gerbang.
     gerbang.addEventListener('keydown', function (e) { e.stopPropagation(); });
