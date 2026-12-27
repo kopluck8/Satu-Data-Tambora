@@ -232,7 +232,9 @@ Kode dan panduan Mesin Data: [`apps-script/mesin-data/README.md`](apps-script/me
 
 ## Foto
 
-Foto latar ada di `assets/foto/` (versi besar 1920 px dan versi `-kecil` 720 px untuk ubin dan kartu). Data EXIF, termasuk lokasi GPS, sudah dihapus. Kredit tampil di pojok sorotan dan diatur di kolom `kredit` tab `Tema`.
+Foto latar ada di `assets/foto/` (versi besar 1920 px dan versi `-kecil` 720 px untuk ubin dan kartu). Data EXIF, termasuk lokasi GPS, sudah dihapus, warna diubah ke sRGB, dan stempel koordinat yang tercetak di foto sudah dipotong. Kredit tampil di pojok sorotan dan diatur di kolom `kredit` tab `Tema`.
+
+Sejak 27 Desember 2026 setiap tema dan kartu punya foto dari dokumentasi Balai: foto TN Tambora (EXIF `TNT`) diberi kredit "Dok. TN Tambora", foto Dwi Oblo diberi kredit "Dwi Oblo". Kartu resor memakai foto yang lokasinya bisa dipastikan dari GPS foto (Piong, Kawinda Toi, Doro Tabe, Doroncanga) atau dari nama berkasnya (Pancasila). Kartu Resor Oi Katupa dan Doropeti masih memakai foto hutan sebagai ilustrasi sampai ada foto dari resornya.
 
 Untuk foto baru, cara termudah: unggah ke Google Drive, bagikan **Siapa saja yang memiliki link: Pelihat**, lalu tempel link file-nya di kolom `gambar`. Kolom `fokus` (misalnya `50% 45%`) mengatur bagian foto yang tetap terlihat saat dipotong layar. Bila `gambar` kosong, dashboard membuat ilustrasi otomatis sesuai warna tema dan jenis isi.
 

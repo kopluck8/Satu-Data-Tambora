@@ -6,17 +6,29 @@
   {"tema": "Air terjun di kawasan TN Tambora", "src": "assets/foto/wisata.jpg", "kredit": "Dwi Oblo"},
   {"tema": "Elang di atas tajuk hutan Tambora", "src": "assets/foto/smart.jpg", "kredit": "Dok. TN Tambora"},
   {"tema": "Api di savana pada musim kemarau", "src": "assets/foto/karhut.jpg", "kredit": ""},
-  {"tema": "Pemadaman kebakaran oleh petugas dan MPA", "src": "assets/foto/pemadaman.jpg", "kredit": ""}
+  {"tema": "Pemadaman kebakaran oleh petugas dan MPA", "src": "assets/foto/pemadaman.jpg", "kredit": ""},
+  {"tema": "Elang flores bertengger di cemara gunung", "src": "assets/foto/elang-flores.jpg", "kredit": "Dok. TN Tambora"},
+  {"tema": "Trimeresurus insularis di semak hutan", "src": "assets/foto/ular-trimeresurus.jpg", "kredit": ""},
+  {"tema": "Rusa timor di tepi hutan", "src": "assets/foto/rusa-timor.jpg", "kredit": ""},
+  {"tema": "Anggrek epifit berbunga di tajuk pohon", "src": "assets/foto/anggrek.jpg", "kredit": ""},
+  {"tema": "Kawanan burung perling di lubang pohon mati", "src": "assets/foto/burung-sarang.jpg", "kredit": ""},
+  {"tema": "Fumarol di dinding kaldera", "src": "assets/foto/fumarol.jpg", "kredit": ""},
+  {"tema": "Danau di dasar kaldera", "src": "assets/foto/danau-kaldera.jpg", "kredit": "Dok. TN Tambora"},
+  {"tema": "Senja di atas lautan awan Gunung Tambora", "src": "assets/foto/senja-tambora.jpg", "kredit": "Dwi Oblo"}
  ],
  "resor": {
   "piong": [
-   {"tema": "Hamparan savana Piong berlatar Gunung Tambora", "src": "", "kredit": "", "utama": true},
+   {"tema": "Hamparan savana dan hutan Piong dari udara", "src": "assets/foto/savana-piong.jpg", "kredit": "", "utama": true},
+   {"tema": "Hamparan savana Piong berlatar Gunung Tambora", "src": "", "kredit": ""},
    {"tema": "Bibir kaldera dari jalur pendakian Piong (2.415 mdpl)", "src": "assets/foto/puncak.jpg", "kredit": ""},
    {"tema": "Jalur pendakian berkendara Piong (4x4 dan motor trail)", "src": "", "kredit": ""},
    {"tema": "Rusa timor di savana Piong", "src": "", "kredit": ""},
    {"tema": "Pengamatan burung di Piong", "src": "", "kredit": ""},
    {"tema": "Patroli dan pemadaman kebakaran savana", "src": "", "kredit": ""},
-   {"tema": "Kantor Resor Piong dan tim resor", "src": "", "kredit": ""}
+   {"tema": "Kantor Resor Piong dan tim resor", "src": "", "kredit": ""},
+   {"tema": "Menara pantau kebakaran di savana Piong", "src": "assets/foto/menara-pantau.jpg", "kredit": ""},
+   {"tema": "Pos III jalur pendakian Piong dari udara", "src": "assets/foto/pos3-piong.jpg", "kredit": ""},
+   {"tema": "Kaldera dari bibir kawah jalur Piong", "src": "assets/foto/kaldera-luas.jpg", "kredit": ""}
   ],
   "oi-katupa": [
    {"tema": "Savana dan hutan pamah Oi Katupa", "src": "", "kredit": "", "utama": true},
@@ -27,7 +39,8 @@
    {"tema": "Kantor Resor Oi Katupa dan tim resor", "src": "", "kredit": ""}
   ],
   "kawinda-toi": [
-   {"tema": "Hutan di jalur pendakian Kawinda Toi", "src": "", "kredit": "", "utama": true},
+   {"tema": "Air Terjun Bidadari di Kawinda Toi", "src": "assets/foto/air-terjun-bidadari.jpg", "kredit": "", "utama": true},
+   {"tema": "Hutan di jalur pendakian Kawinda Toi", "src": "", "kredit": ""},
    {"tema": "Air Terjun Oi Marai", "src": "", "kredit": ""},
    {"tema": "Madu hutan Kawinda Toi", "src": "", "kredit": ""},
    {"tema": "Sumber air di dalam kawasan", "src": "", "kredit": ""},
@@ -35,20 +48,23 @@
    {"tema": "Kantor Resor Kawinda Toi dan tim resor", "src": "", "kredit": ""}
   ],
   "doro-tabe": [
-   {"tema": "Savana dan fitur geologi Doro Tabe", "src": "", "kredit": "", "utama": true},
-   {"tema": "Batas Zona Khusus So Tompo", "src": "", "kredit": ""},
+   {"tema": "Batas Zona Khusus So Tompo", "src": "assets/foto/so-tompo-2.jpg", "kredit": "", "utama": true},
+   {"tema": "Savana dan fitur geologi Doro Tabe", "src": "", "kredit": ""},
    {"tema": "Hutan pamah Doro Tabe", "src": "", "kredit": ""},
    {"tema": "Patroli gabungan di areal perambahan", "src": "", "kredit": ""},
    {"tema": "Rekomendasi lokasi kantor resor di Hodo (Jalan Lintas Calabai)", "src": "", "kredit": ""},
    {"tema": "Tim Resor Doro Tabe", "src": "", "kredit": ""}
   ],
   "doroncanga": [
-   {"tema": "Sanctuary Rusa Timor Doroncanga", "src": "", "kredit": "", "utama": true},
-   {"tema": "Jalur pendakian berkendara Doroncanga", "src": "", "kredit": ""},
-   {"tema": "Savana Doroncanga", "src": "", "kredit": ""},
+   {"tema": "Savana Doroncanga", "src": "assets/foto/savana-doroncanga.jpg", "kredit": "", "utama": true},
+   {"tema": "Sanctuary Rusa Timor Doroncanga", "src": "", "kredit": ""},
+   {"tema": "Jalur pendakian berkendara Doroncanga", "src": "assets/foto/pendakian-offroad.jpg", "kredit": "Dwi Oblo"},
    {"tema": "Fitur geologi pascaletusan 1815", "src": "", "kredit": ""},
    {"tema": "Pemadaman kebakaran hutan", "src": "", "kredit": ""},
-   {"tema": "Pos 1 Doroncanga (kantor resor) dan tim resor", "src": "", "kredit": ""}
+   {"tema": "Pos 1 Doroncanga (kantor resor) dan tim resor", "src": "", "kredit": ""},
+   {"tema": "Ternak di savana Doroncanga berlatar Gunung Tambora", "src": "assets/foto/ternak-savana.jpg", "kredit": "Dwi Oblo"},
+   {"tema": "Jalur offroad di savana Doroncanga", "src": "assets/foto/jalur-offroad.jpg", "kredit": "Dwi Oblo"},
+   {"tema": "Puncak Gunung Tambora dari jalur Doroncanga", "src": "assets/foto/puncak-doroncanga.jpg", "kredit": "Dwi Oblo"}
   ],
   "doropeti": [
    {"tema": "Hutan Doropeti", "src": "", "kredit": "", "utama": true},
@@ -59,7 +75,8 @@
    {"tema": "Kantor Resor Doropeti dan tim resor", "src": "", "kredit": ""}
   ],
   "pancasila": [
-   {"tema": "Jalur pendakian Pancasila menembus hutan pegunungan", "src": "", "kredit": "", "utama": true},
+   {"tema": "Pura Agung Udaya Parwata di jalur pendakian Pancasila", "src": "assets/foto/pura-udaya-parwata.jpg", "kredit": "Dwi Oblo", "utama": true},
+   {"tema": "Jalur pendakian Pancasila menembus hutan pegunungan", "src": "", "kredit": ""},
    {"tema": "Puncak dan kaldera dari jalur Pancasila", "src": "", "kredit": ""},
    {"tema": "Rusa timor di Pancasila", "src": "", "kredit": ""},
    {"tema": "Pos pendakian dan layanan SIMAKSI", "src": "", "kredit": ""},
